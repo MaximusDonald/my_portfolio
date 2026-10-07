@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Donald Chogou - IA & Informatique</title>
+    <style>
+        /* Variables de couleurs */
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --text-main: #334155;
+            --text-muted: #64748b;
+            --bg-sidebar: #f8fafc;
+        }
+
+        /* Réinitialisation et base */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e2e8f0;
+            color: var(--text-main);
+            line-height: 1.4;
+            font-size: 13px; /* Taille réduite pour tout faire tenir */
+        }
+
+        /* Format A4 */
+        .cv-container {
+            width: 21cm;
+            min-height: 29.7cm;
+            margin: 20px auto;
+            background: #ffffff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            overflow: hidden;
+        }
+
+        /* Colonne de gauche (Sidebar) */
+        .sidebar {
+            width: 32%;
+            background-color: var(--primary);
+            color: #f8fafc;
+            padding: 25px 20px;
+        }
+
+        .sidebar h2 {
+            color: #fff;
+            font-size: 1.1em;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 5px;
+            margin: 20px 0 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .contact-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .contact-list li {
+            margin-bottom: 8px;
+            font-size: 0.95em;
+            word-wrap: break-word;
+        }
+
+        .contact-list a {
+            color: #93c5fd;
+            text-decoration: none;
+        }
+
+        /* Badges de compétences très compacts */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            list-style: none;
+        }
+
+        .skills-list li {
+            background: rgba(255, 255, 255, 0.1);
+            color: #e2e8f0;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .text-list {
+            list-style: none;
+            font-size: 0.95em;
+        }
+        
+        .text-list li {
+            margin-bottom: 6px;
+        }
+
+        /* Colonne de droite (Contenu principal) */
+        .main-content {
+            width: 68%;
+            padding: 25px 30px;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--primary);
+            font-size: 2.2em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.1;
+            margin-bottom: 5px;
+        }
+
+        header h2 {
+            color: var(--secondary);
+            font-size: 1.1em;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .profile-text {
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .main-content h3.section-title {
+            color: var(--primary);
+            font-size: 1.1em;
+            text-transform: uppercase;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+            margin-top: 15px;
+        }
+
+        .item {
+            margin-bottom: 12px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.05em;
+        }
+
+        .item-title a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        .item-company {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .item-date {
+            font-size: 0.85em;
+            color: var(--text-muted);
+            font-weight: 500;
+            text-align: right;
+            min-width: 120px;
+        }
+
+        .item ul {
+            padding-left: 15px;
+            font-size: 0.95em;
+        }
+
+        .item ul li {
+            margin-bottom: 3px;
+        }
+
+        .tag {
+            font-size: 0.7em;
+            background: #e2e8f0;
+            padding: 1px 6px;
+            border-radius: 8px;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+        /* Paramètres d'impression (Ctrl+P) */
+        @media print {
+            body {
+                background: white;
+            }
+            .cv-container {
+                margin: 0;
+                width: 100%;
+                box-shadow: none;
+            }
+            /* Force l'impression des couleurs de fond (Important pour la barre de gauche) */
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        
+        <!-- COLONNE GAUCHE (Sidebar) -->
+        <aside class="sidebar">
+            <h2 style="margin-top: 0;">Contact</h2>
+            <ul class="contact-list">
+                <li>📧 donaldchogou@gmail.com</li>
+                <li>📱 +229 0144452240</li>
+                <li>📍 Abomey-Calavi, Bénin</li>
+                <li>💻 <a href="https://github.com/MaximusDonald" target="_blank">github.com/MaximusDonald</a></li>
+                <li>🔗 <a href="https://www.linkedin.com/in/donald-chogou-b44174354" target="_blank">LinkedIn</a></li>
+            </ul>
+
+            <h2>Compétences</h2>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>C/C++</li>
+                <li>SQL</li>
+                <li>JavaScript</li>
+                <li>FastAPI</li>
+                <li>React</li>
+                <li>Laravel</li>
+                <li>Django</li>
+                <li>CrewAI</li>
+                <li>LangChain</li>
+                <li>PyTorch</li>
+                <li>Scikit-learn</li>
+                <li>XGBoost</li>
+                <li>Pandas</li>
+                <li>ChromaDB</li>
+                <li>Gemini API</li>
+                <li>Git</li>
+                <li>PostgreSQL</li>
+                <li>Docker</li>
+            </ul>
+
+            <h2>Certifications</h2>
+            <ul class="text-list">
+                <li><strong>Kaggle :</strong> Python, Pandas, SQL</li>
+                <li><strong>Sololearn :</strong> Advanced Python</li>
+            </ul>
+
+            <h2>Langues</h2>
+            <ul class="text-list">
+                <li>Français (Courant)</li>
+                <li>Anglais (Intermédiaire)</li>
+            </ul>
+
+            <h2>Centres d'intérêts</h2>
+            <ul class="text-list">
+                <li>IA & Machine Learning</li>
+                <li>Développement Web & Mobile</li>
+                <li>Robots</li>
+                <li>Lecture</li>
+            </ul>
+        </aside>
+
+        <!-- COLONNE DROITE (Contenu principal) -->
+        <main class="main-content">
+            
+            <header>
+                <h1>Donald Chogou</h1>
+                <h2>Étudiant en IA & Informatique</h2>
+            </header>
+
+            <p class="profile-text">
+                Étudiant en Licence IA à l'IFRI spécialisé en architectures d'agents autonomes, NLP et modélisation prédictive. Alliant de solides bases théoriques à des compétences de développement Full-Stack pour concevoir des applications intelligentes et robustes.
+            </p>
+
+            <h3 class="section-title">Expérience Professionnelle</h3>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Stage Développeur d'IA <span class="item-company">| Rightcom</span></span>
+                    <span class="item-date">Juin - Juil 2026 | Cotonou</span>
+                </div>
+                <ul>
+                    <li>Conception et mise en place d'un chatbot interne (RAG) pour automatiser l'accès aux procédures du service Qualité et Performance.</li>
+                    <li>Conception d'un système de gestion de rôles (RBAC) et synchronisation automatique avec Google Drive.</li>
+                </ul>
+            </div>
+
+            <h3 class="section-title">Hackathons & Distinctions</h3>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">13ème National (Bénin) <span class="item-company">| Hackathon DataTour 2026</span></span>
+                    <span class="item-date">Mai - Juin 2026</span>
+                </div>
+                <ul>
+                    <li><strong>Détection de fraudes Mobile Money :</strong> Score de 0.35597545 PRAUC sur des transactions réelles.</li>
+                    <li>Architecture hybride associant <strong>XGBoost</strong> et Régression Logistique. Analyse de graphes de transactions.</li>
+                </ul>
+            </div>
+
+            <h3 class="section-title">Projets</h3>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title"><a href="https://learnquiz-frontend.onrender.com" target="_blank">LearnQuiz – Plateforme Éducative par l'IA</a></span>
+                    <span class="item-date">GitHub</span>
+                </div>
+                <ul>
+                    <li>Transformation de cours (PDF/MD) en quiz interactifs et résumés via l'API Gemini.</li>
+                    <li>Frontend React 18 (TypeScript, Zustand, Vite) & Backend FastAPI (PostgreSQL, SQLAlchemy).</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title"><a href="https://dataprep-frontend.vercel.app" target="_blank">Dataprep – Assistant de Prétraitement</a> <span class="tag">En cours</span></span>
+                    <span class="item-date">GitHub</span>
+                </div>
+                <ul>
+                    <li>Analyse exploratoire automatique de datasets tabulaires pour la détection d'anomalies avec recommandations LLM.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title"><a href="https://github.com/MaximusDonald/crew-search-agent" target="_blank">Crew Search Agent – Assistant de Recherche Web</a></span>
+                    <span class="item-date">GitHub</span>
+                </div>
+                <ul>
+                    <li>Orchestration d'agents autonomes de recherche sémantique à l'aide de <strong>CrewAI</strong>.</li>
+                    <li>Génération de rapports de synthèse grâce à l'intégration locale de <strong>Llama 70B</strong>.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">ChessResNet – Moteur d'Échecs Supervisé</span>
+                    <span class="item-date">Projet Perso</span>
+                </div>
+                <ul>
+                    <li>Réseau convolutif (CNN) à double tête de ~7.2M paramètres entraîné sur 44M de positions (Optimisation GPU AMP FP16).</li>
+                </ul>
+            </div>
+
+            <h3 class="section-title">Éducation</h3>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Licence Informatique – Option IA <span class="item-company">| IFRI - UAC</span></span>
+                    <span class="item-date">2024 - Présent</span>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

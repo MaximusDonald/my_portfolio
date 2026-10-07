@@ -1,8 +1,8 @@
-# Portfolio — Mélon Joanès AFAGNIBO · ElFuegoX
+# Portfolio — CHOGOU Donald · ElFuegoX
 
 > Développeur Full-Stack · Étudiant en Intelligence Artificielle à l'IFRI (UAC, Bénin)
 
-🔗 **Live :** [elfuegox.github.io/portfolio](https://elfuegox.github.io/portfolio)
+🔗 **Live :** [elfuegox.github.io/portfolio](https://maximusdonald.github.io/portfolio)
 
 ---
 
@@ -30,11 +30,11 @@ portfolio/
 ├── css/
 │   ├── tailwind-input.css             # Entrée Tailwind
 │   └── tailwind.css                   # CSS compilé pour la production
-├── logo_mj.jpg                       # Logo dark mode
-├── logo_mj_light.png                 # Logo light mode
+├── logo_cd.png                       # Logo dark mode
+├── logo_cd_light.png                 # Logo light mode
 ├── moiIndaba.jpeg                    # Photo de profil
-├── CV_Melon_Joanes_AFAGNIBO_EN.pdf   # CV — English version
-├── CV_Melon_Joanes_AFAGNIBO_FR.pdf   # CV — Version française
+├── CV_Donald_Chogou_en.pdf   # CV — English version
+├── CV_Donald_Chogou.pdf   # CV — Version française
 ├── img/
 │   ├── xonet.jpg
 │   ├── voicenote.jpg
@@ -50,7 +50,7 @@ portfolio/
 1. Installer les dépendances : `npm install`
 2. Compiler le CSS : `npm run build:css`
 3. Settings → Pages → Source : `main` branch, root `/`
-4. Live sur `https://elfuegox.github.io/portfolio` en 2 minutes ✅
+4. Live sur `https://maximusdonald.github.io/portfolio` en 2 minutes ✅
 
 ---
 

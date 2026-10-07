@@ -8,19 +8,19 @@
   <style>
     html,
     body {
-      background-color: #0B0F14;
-      color: #E6EDF3;
+      background-color: #071b19;
+      color: #f1f2e9;
     }
 
     html.light,
     html.light body {
-      background-color: #D4C9B8 !important;
-      color: #0F172A !important;
+      background-color: #f2efe5 !important;
+      color: #17342e !important;
     }
 
     html.light #logo-mobile,
     html.light #logo-desktop {
-      content: url('logo_mj_light.png');
+      content: url('logo_cd_light.png');
     }
   </style>
   <script>
@@ -31,43 +31,40 @@
       if (isLight) {
         html.classList.remove('dark');
         html.classList.add('light');
-        html.style.backgroundColor = '#D4C9B8';
+        html.style.backgroundColor = '#f2efe5';
       } else {
         html.classList.remove('light');
         html.classList.add('dark');
-        html.style.backgroundColor = '#0B0F14';
+        html.style.backgroundColor = '#071b19';
       }
     })();
   </script>
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <title>Mélon Joanès AFAGNIBO — Fullstack Web Developer · AI & Data Enthusiast</title>
+  <title>Donald Chogou — AI & Computer Science Student · Full-Stack Developer</title>
 
-  <!-- Favicon (Logo MJ comme icône du site) -->
-  <link rel="icon" type="image/jpeg" href="logo_mj.jpg" />
-  <link rel="preload" as="image" href="logo_mj.jpg" />
-  <link rel="preload" as="image" href="logo_mj_light.png" />
-  <link rel="preload" as="image" href="moiIndaba.jpeg" fetchpriority="high" />
+  <!-- Favicon (Logo DC comme icône du site) -->
+  <link rel="icon" type="image/jpeg" href="logo_cd.png" />
+  <link rel="preload" as="image" href="logo_cd.png" />
+  <link rel="preload" as="image" href="logo_cd_light.png" />
 
   <!-- SEO -->
   <meta name="description"
-    content="Portfolio de Mélon Joanès AFAGNIBO — Étudiant IA à l'IFRI, développeur Full-Stack. Projets XoNet, VoiceNote, Thomas, DM Arena." />
-  <meta name="author" content="Mélon Joanès AFAGNIBO" />
-  <link rel="canonical" href="https://elfuegox.github.io/" />
+    content="Portfolio de Donald Chogou — Étudiant en IA à l'IFRI et développeur full-stack. Découvrez mes projets en IA, data et développement logiciel." />
+  <meta name="author" content="Donald Chogou" />
+  <link rel="canonical" href="https://maximusdonald.github.io/" />
 
   <!-- Open Graph (LinkedIn, WhatsApp, Discord) -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://elfuegox.github.io/" />
-  <meta property="og:title" content="Mélon Joanès AFAGNIBO — Fullstack Dev & AI Enthusiast" />
+  <meta property="og:url" content="https://maximusdonald.github.io/" />
+  <meta property="og:title" content="Donald Chogou — AI & Computer Science Student" />
   <meta property="og:description"
-    content="Étudiant en IA à l'IFRI · Développeur Full-Stack · Projets XoNet, VoiceNote, Thomas, DM Arena." />
-  <meta property="og:image" content="https://elfuegox.github.io/moiIndaba.jpeg" />
+    content="Étudiant en intelligence artificielle à l'IFRI · Développement full-stack · NLP · Agents autonomes · Modélisation prédictive" />
   <meta property="og:locale" content="fr_FR" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mélon Joanès AFAGNIBO — Fullstack Dev & AI" />
-  <meta name="twitter:description" content="Étudiant IA à l'IFRI · Développeur Full-Stack" />
-  <meta name="twitter:image" content="https://elfuegox.github.io/moiIndaba.jpeg" />
+  <meta name="twitter:title" content="Donald Chogou — AI & Computer Science Student" />
+  <meta name="twitter:description" content="Étudiant en IA à l'IFRI · Développement full-stack · NLP · Agents autonomes" />
 
 
   <link href="https://fonts.googleapis.com" rel="preconnect" />
@@ -544,6 +541,151 @@
   </style>
 
   <link rel="stylesheet" href="css/tailwind.css" />
+  <style>
+    /* Direction artistique : carnet de laboratoire, entre végétal profond et cuivre clair. */
+    :root {
+      --bg-body: #071b19;
+      --bg-surface: #0d2925;
+      --bg-surface-hover: #143a34;
+      --border: #244b43;
+      --border-accent: rgba(242, 184, 95, .5);
+      --text-primary: #f1f2e9;
+      --text-secondary: #b3c6bc;
+      --text-tertiary: #829a8f;
+      --accent: #52d6b2;
+      --accent-hover: #8ae6c9;
+      --flame: #f2b85f;
+      --glow: rgba(82, 214, 178, .18);
+    }
+
+    html.light,
+    html.light body {
+      --bg-body: #f2efe5 !important;
+      --bg-surface: #fbfaf5 !important;
+      --bg-surface-hover: #e8e6d8 !important;
+      --border: #c9d5c9 !important;
+      --border-accent: rgba(16, 112, 91, .42) !important;
+      --text-primary: #17342e !important;
+      --text-secondary: #46635a !important;
+      --text-tertiary: #71877d !important;
+      --accent: #087e68 !important;
+      --accent-hover: #05634f !important;
+      --flame: #b97927 !important;
+      --glow: rgba(8, 126, 104, .14) !important;
+    }
+
+    body {
+      background-image: radial-gradient(ellipse at 82% 3%, rgba(82, 214, 178, .08), transparent 34%),
+        linear-gradient(rgba(135, 183, 163, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(135, 183, 163, .035) 1px, transparent 1px);
+      background-size: auto, 44px 44px, 44px 44px;
+      background-attachment: fixed;
+    }
+
+    html.light body {
+      background-image: radial-gradient(ellipse at 82% 3%, rgba(8, 126, 104, .08), transparent 34%),
+        linear-gradient(rgba(23, 52, 46, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 52, 46, .035) 1px, transparent 1px);
+    }
+
+    aside {
+      background-color: color-mix(in srgb, var(--bg-body) 94%, var(--accent)) !important;
+      border-right: 1px solid var(--border) !important;
+      box-shadow: 12px 0 48px rgba(0, 0, 0, .08);
+    }
+
+    .name-reveal-primary,
+    .name-reveal-alias { color: var(--text-primary); }
+    .name-reveal-primary { font-family: 'Fraunces', Georgia, serif; letter-spacing: -.045em; }
+    h1.name-reveal-primary { font-size: clamp(3.4rem, 7.4vw, 6.4rem); line-height: .98; max-width: 850px; }
+    h1.name-reveal-alias { font-size: clamp(3.4rem, 7.4vw, 6.4rem); line-height: .98; }
+    h1, h2, h3 { letter-spacing: -.035em; }
+    .font-serif-title { font-family: 'Fraunces', Georgia, serif; }
+
+    #hero { gap: 2rem; padding-top: 2.5rem; }
+    #hero > div:first-child {
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--bg-surface);
+      padding: .55rem .9rem;
+      letter-spacing: .04em;
+    }
+    #hero > div:first-child .pulse-dot { background: var(--flame); }
+    #hero > div:nth-child(2) p { color: var(--accent); font-size: 1.05rem; letter-spacing: .02em; }
+    #hero > div:nth-child(3) { align-items: center; gap: 3rem; }
+    #hero > div:nth-child(3) > p { font-size: clamp(1.05rem, 1.55vw, 1.3rem); line-height: 1.85; max-width: 54ch; }
+
+    #photo-placeholder {
+      border: 1px dashed var(--accent) !important;
+      border-radius: 1.25rem !important;
+      background: linear-gradient(145deg, var(--bg-surface), color-mix(in srgb, var(--bg-surface) 75%, var(--flame))) !important;
+      box-shadow: inset 0 0 0 8px color-mix(in srgb, var(--bg-body) 48%, transparent) !important;
+      transform: rotate(1.5deg);
+    }
+    #photo-placeholder .material-symbols-outlined { color: var(--accent); font-size: 3rem; }
+    #photo-placeholder span:last-child { text-transform: uppercase; letter-spacing: .14em; }
+
+    .dashed-sep { border-color: var(--flame); opacity: .55; margin: .5rem 0; }
+    .project-card {
+      border-radius: 1rem !important;
+      background: color-mix(in srgb, var(--bg-surface) 90%, transparent) !important;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, .08);
+    }
+    .project-card::before { height: 3px; opacity: .75; background: linear-gradient(90deg, var(--accent), var(--flame), transparent 78%); }
+    #projets .flex-col.gap-6 { counter-reset: project; }
+    #projets .project-card { counter-increment: project; padding-bottom: 3.25rem !important; }
+    #projets .project-card::after {
+      content: '0' counter(project);
+      position: absolute;
+      right: 1.5rem;
+      bottom: .85rem;
+      color: var(--text-tertiary);
+      font: 500 .7rem 'JetBrains Mono', monospace;
+      letter-spacing: .12em;
+      opacity: .75;
+    }
+    .project-card:hover { transform: translateY(-4px); box-shadow: 0 22px 46px -18px var(--glow); }
+    .dock-pill { border-radius: 999px; font-size: .75rem; padding: .35rem .7rem; }
+    .dock-pill:hover { transform: translateY(-2px); }
+
+    #stack .grid > div {
+      border-radius: 1rem !important;
+      background: color-mix(in srgb, var(--bg-surface) 88%, transparent) !important;
+      border-top: 2px solid var(--flame) !important;
+    }
+    #stack .grid > div:nth-child(even) { border-top-color: var(--accent) !important; }
+    #timeline-wrapper > div:first-child { opacity: .35; }
+    .timeline-dot { border-color: var(--flame) !important; }
+    .timeline-item.active .timeline-dot { border-color: var(--accent) !important; }
+    .timeline-card > div { border-radius: .75rem !important; }
+    footer {
+      border-style: solid !important;
+      background: linear-gradient(145deg, var(--bg-surface), color-mix(in srgb, var(--bg-surface) 78%, var(--accent))) !important;
+    }
+    footer a { border-radius: .9rem !important; }
+    .nav-link.active { border-left-width: 3px; border-radius: 0 999px 999px 0; }
+    ::selection { background: var(--flame) !important; color: #10241f !important; }
+    html.light ::selection,
+    html.light ::-moz-selection { background: rgba(8, 126, 104, .18) !important; color: #075b4d !important; }
+    .dark ::selection,
+    .dark ::-moz-selection { background: rgba(82, 214, 178, .24) !important; color: #a4f1d7 !important; }
+    #mobile-drawer { background-color: color-mix(in srgb, var(--bg-body) 94%, transparent) !important; }
+    #mobile-menu-btn,
+    #theme-toggle,
+    #theme-toggle-mobile,
+    #lang-toggle { border: 1px solid var(--border); }
+    .cv-preview-popup { border-radius: 1rem; }
+
+    @media (max-width: 1023px) {
+      header.lg\:hidden { background-color: color-mix(in srgb, var(--bg-body) 92%, transparent) !important; }
+      #hero { padding-top: 2rem; }
+      #hero > div:nth-child(3) { align-items: flex-start; gap: 1.5rem; }
+      #photo-placeholder { width: 100%; max-width: 320px; height: 220px; transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
 
 <body class="relative">
@@ -555,9 +697,9 @@
   <header
     class="lg:hidden fixed top-0 left-0 right-0 z-40 bg-[var(--bg-body)]/90 backdrop-blur-md border-b border-[var(--border)] px-6 py-3 flex items-center justify-between">
     <div class="flex items-center gap-3">
-      <img id="logo-mobile" src="logo_mj.jpg" alt="Logo MJ"
+      <img id="logo-mobile" src="logo_cd.png" alt="Logo DC"
         class="w-8 h-8 rounded-lg object-cover border border-[var(--border)] shadow-sm" />
-      <span class="font-bold text-sm text-[var(--text-primary)]">Mélon Joanès AFAGNIBO</span>
+      <span class="font-bold text-sm text-[var(--text-primary)]">Donald Chogou</span>
     </div>
     <div class="flex items-center gap-2">
       <button id="theme-toggle-mobile" aria-label="Toggle theme"
@@ -583,13 +725,13 @@
       </div>
       <nav class="flex flex-col gap-4 text-lg">
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-          href="#hero">Accueil</a>
+          href="#hero">À propos</a>
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-          href="#projets">Projets</a>
+          href="#projets">Réalisations</a>
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-          href="#stack">Stack</a>
+          href="#stack">Atelier</a>
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-          href="#parcours">Parcours</a>
+          href="#parcours">Repères</a>
       </nav>
     </div>
     <div class="grid grid-cols-2 gap-2">
@@ -599,16 +741,16 @@
         <span class="material-symbols-outlined text-base text-[var(--accent)]">visibility</span>
         <span>Aperçu CV</span>
       </button>
-      <a href="CV_Melon_Joanes_AFAGNIBO_EN.pdf" download="CV_Melon_Joanes_AFAGNIBO_EN.pdf"
+      <a href="CV_Donald_Chogou_en.pdf" download="CV_Donald_Chogou_en.pdf"
         class="py-3 px-2 rounded-xl bg-[var(--accent)] text-center font-medium text-white hover:opacity-90 transition-opacity flex items-center justify-center gap-1.5 text-xs sm:text-sm shadow-sm">
         <span class="material-symbols-outlined text-base">download</span>
         <span>Télécharger</span>
       </a>
     </div>
     <div class="flex justify-center gap-6 text-[var(--text-secondary)]">
-      <a href="https://github.com/ElFuegoX" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://linkedin.com/in/melon-joanes-afagnibo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="mailto:afagnibomelonjoanes@gmail.com">Email</a>
+      <a href="https://github.com/MaximusDonald" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/donald-chogou-b44174354" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:donaldchogou@gmail.com">Email</a>
     </div>
   </div>
   </div>
@@ -618,10 +760,10 @@
     <aside
       class="w-full lg:w-[320px] lg:fixed lg:top-0 lg:bottom-0 lg:left-0 z-30 bg-[var(--bg-body)]/95 backdrop-blur-md border-r border-[var(--border)] flex flex-col justify-between p-8 overflow-y-auto hidden lg:flex">
       <div class="flex flex-col gap-8">
-        <!-- Logo MJ & Live Local Time (Awwwards Studio Status) -->
+        <!-- Logo DC & Live Local Time (Awwwards Studio Status) -->
         <div class="flex items-center justify-between">
-          <a href="#" class="block group" title="Mélon Joanès AFAGNIBO">
-            <img id="logo-desktop" src="logo_mj.jpg" alt="Logo MJ"
+          <a href="#" class="block group" title="Donald Chogou">
+            <img id="logo-desktop" src="logo_cd.png" alt="Logo DC"
               class="w-10 h-10 rounded-xl object-cover border border-[var(--border)] group-hover:border-[var(--accent)] transition-all duration-300 flame-glow" />
           </a>
           <div
@@ -637,12 +779,12 @@
 
         <!-- Identity -->
         <div>
-          <div class="name-reveal-container" title="Survolez pour révéler l'alias">
-            <span class="name-reveal-primary font-bold text-xl text-[var(--accent)]">Mélon Joanès AFAGNIBO</span>
-            <span class="name-reveal-alias font-bold text-xl text-[var(--accent)]">ElFuegoX</span>
+          <div class="name-reveal-container" title="Profil GitHub">
+            <span class="name-reveal-primary font-bold text-xl text-[var(--accent)]">Donald Chogou</span>
+            <span class="name-reveal-alias font-bold text-xl text-[var(--accent)]">MaximusDonald</span>
           </div>
-          <p class="mt-2 text-sm text-[var(--text-primary)] font-semibold">Fullstack Web Developer</p>
-          <p class="mt-1 text-sm text-[var(--text-primary)] font-semibold">AI & Data Enthusiast</p>
+          <p class="mt-2 text-sm text-[var(--text-primary)] font-semibold">Étudiant en IA · Développeur full-stack</p>
+          <p class="mt-1 text-sm text-[var(--text-primary)] font-semibold">NLP · Agents autonomes · Modélisation</p>
           <p class="mt-2 text-xs text-[var(--text-secondary)] font-medium">IFRI · Université d'Abomey-Calavi</p>
         </div>
         <div class="dashed-sep"></div>
@@ -651,15 +793,15 @@
         <nav class="flex flex-col gap-3 text-sm" id="desktop-nav">
           <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3 active"
             href="#projets">
-            <span class="font-medium">Projets</span>
+            <span class="font-medium">Réalisations</span>
           </a>
           <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3"
             href="#stack">
-            <span class="font-medium">Stack</span>
+            <span class="font-medium">Atelier</span>
           </a>
           <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3"
             href="#parcours">
-            <span class="font-medium">Parcours</span>
+            <span class="font-medium">Repères</span>
           </a>
         </nav>
       </div>
@@ -676,8 +818,8 @@
             <div
               class="h-28 bg-[var(--bg-body)] rounded border border-[var(--border)] flex flex-col items-center justify-center p-2 text-center">
               <span class="material-symbols-outlined text-3xl text-[var(--accent)] mb-1">picture_as_pdf</span>
-              <span class="text-xs font-medium text-[var(--text-primary)]">Mélon Joanès AFAGNIBO</span>
-              <span class="text-[10px] text-[var(--text-tertiary)]">Format PDF · Version FR</span>
+              <span class="text-xs font-medium text-[var(--text-primary)]">Donald Chogou</span>
+              <span class="text-[10px] text-[var(--text-tertiary)]">Format PDF · Version française</span>
             </div>
             <div class="mt-2 flex gap-1.5 text-[11px]">
               <button type="button" onclick="document.getElementById('cv-modal').showModal()"
@@ -685,14 +827,14 @@
                 <span class="material-symbols-outlined text-xs">open_in_new</span> Ouvrir
               </button>
               <span class="text-[var(--text-tertiary)]">·</span>
-              <a href="CV_Melon_Joanes_AFAGNIBO_FR.pdf" download="CV_Melon_Joanes_AFAGNIBO_FR.pdf"
+              <a href="CV_Donald_Chogou.pdf" download="CV_Donald_Chogou.pdf"
                 class="text-[var(--text-secondary)] hover:underline flex items-center gap-0.5 cursor-pointer font-medium">
                 <span class="material-symbols-outlined text-xs">download</span> Télécharger
               </a>
             </div>
           </div>
 
-          <a href="CV_Melon_Joanes_AFAGNIBO_EN.pdf" download="CV_Melon_Joanes_AFAGNIBO_EN.pdf"
+          <a href="CV_Donald_Chogou_en.pdf" download="CV_Donald_Chogou_en.pdf"
             class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-hover)] text-[var(--text-primary)] text-sm font-medium border border-[var(--border)] transition-colors group">
             <span class="flex items-center gap-2">
               <span class="material-symbols-outlined text-base text-[var(--accent)]">description</span>
@@ -709,7 +851,7 @@
         <div class="flex items-center justify-between">
           <!-- Social Icons -->
           <div class="flex items-center gap-2">
-            <a href="https://github.com/ElFuegoX" target="_blank" rel="noopener noreferrer"
+            <a href="https://github.com/MaximusDonald" target="_blank" rel="noopener noreferrer"
               class="p-2 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-[var(--bg-surface)] transition-all"
               title="GitHub">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -717,7 +859,7 @@
                   d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
               </svg>
             </a>
-            <a href="https://linkedin.com/in/melon-joanes-afagnibo" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.linkedin.com/in/donald-chogou-b44174354" target="_blank" rel="noopener noreferrer"
               class="p-2 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-[var(--bg-surface)] transition-all"
               title="LinkedIn">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -725,7 +867,7 @@
                   d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.979 0 1.778-.773 1.778-1.729V1.73C24 .774 23.205 0 22.225 0z" />
               </svg>
             </a>
-            <a href="mailto:afagnibomelonjoanes@gmail.com"
+            <a href="mailto:donaldchogou@gmail.com"
               class="p-2 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-[var(--bg-surface)] transition-all"
               title="Email">
               <span class="material-symbols-outlined text-lg leading-none">mail</span>
@@ -757,55 +899,39 @@
           <div
             class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 w-fit">
             <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"></span>
-            <span class="text-xs font-medium text-emerald-400">Disponible pour stages, missions et collaborations</span>
+            <span class="text-xs font-medium text-emerald-400">Étudiant en intelligence artificielle · IFRI</span>
           </div>
 
           <!-- Nom & Titre -->
           <div class="flex flex-col gap-2">
             <!-- H1 with Hover Reveal -->
-            <div class="name-reveal-container" title="Survolez pour révéler l'alias">
+            <div class="name-reveal-container" title="Profil GitHub">
               <h1
                 class="name-reveal-primary font-serif-title text-4xl sm:text-5xl font-medium tracking-tight text-[var(--accent)]">
-                Mélon Joanès AFAGNIBO
+                Donald Chogou
               </h1>
               <span
                 class="name-reveal-alias font-serif-title text-4xl sm:text-5xl font-medium tracking-tight text-[var(--accent)]">
-                ElFuegoX
+                MaximusDonald
               </span>
             </div>
             <p class="text-lg sm:text-xl text-[var(--text-primary)] font-semibold mt-1">
-              Fullstack Web Developer · AI & Data Enthusiast
+              Étudiant en IA & informatique · Développeur full-stack
             </p>
           </div>
 
           <!-- Paragraphe (gauche) + Photo agrandie (droite) -->
           <div class="flex flex-col sm:flex-row items-start gap-8">
-            <p class="flex-1 text-base sm:text-[17px] text-[var(--text-secondary)] leading-relaxed font-normal">
-              Je suis en 3ᵉ année de licence en Intelligence Artificielle à l'IFRI (Université d'Abomey-Calavi, Bénin).
-              Ce
-              qui compte pour moi n'est pas d'empiler les technologies pour la forme, mais de choisir la bonne pour le
-              bon
-              problème : un pipeline ML classique pour classer une langue peu dotée, un système RAG là où la recherche
-              documentaire prime, une automatisation n8n là où un modèle serait too much. Et quand le besoin est avant
-              tout produit, je construis l'application complète, de l'architecture backend jusqu'à l'interface. Mon
-              objectif est simple : construire des outils fiables, bien pensés, et qui rendent un vrai service.
-            </p>
+            <p class="flex-1 text-base sm:text-[17px] text-[var(--text-secondary)] leading-relaxed font-normal">Étudiant en licence IA à IFRI, spécialisation en architectures d'agents autonomes, traitement automatique du langage (NLP) et modélisation prédictive. Je combine de solides bases théoriques et des compétences full-stack pour concevoir des applications intelligentes et robustes.</p>
 
-            <!-- Photo Personnelle (cliquable avec modale) -->
-            <button id="open-photo-modal" type="button" aria-label="Agrandir la photo"
-              class="relative group shrink-0 cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] rounded-2xl">
-              <div onclick="document.getElementById('photo-modal').showModal()"
-                class="w-50 h-60 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-[var(--border)] group-hover:border-[var(--accent)] transition-all duration-300 flame-glow bg-[var(--bg-surface)] flex items-center justify-center relative cursor-pointer">
-                <img src="moiIndaba.jpeg" alt="Mélon Joanès AFAGNIBO"
-                  class="w-full h-full object-cover object-[50%_15%] group-hover:scale-105 transition-transform duration-500 ease-out"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                <div
-                  class="hidden flex-col items-center justify-center text-[var(--text-tertiary)] group-hover:text-[var(--accent)] transition-colors p-2 text-center">
-                  <span class="material-symbols-outlined text-3xl">account_circle</span>
-                  <span class="text-[10px] font-mono-code mt-0.5 font-medium">Ta Photo</span>
-                </div>
+            <!-- Emplacement réservé pour une future photo de profil -->
+            <div id="photo-placeholder" role="img" aria-label="Emplacement réservé pour une future photo de profil"
+              class="relative group shrink-0 w-50 h-60 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-[var(--border)] flame-glow bg-[var(--bg-surface)] flex items-center justify-center">
+              <div class="flex flex-col items-center justify-center text-[var(--text-tertiary)] p-2 text-center">
+                <span class="material-symbols-outlined text-4xl">account_circle</span>
+                <span class="text-xs font-mono-code mt-2">Photo à ajouter</span>
               </div>
-            </button>
+            </div>
           </div>
         </section>
 
@@ -814,233 +940,59 @@
         <!-- SECTION 2: PROJETS -->
         <section class="flex flex-col gap-10 scroll-mt-20" id="projets">
           <div class="reveal">
-            <h2 class="font-serif-title text-3xl sm:text-4xl font-medium text-[var(--text-primary)]">Projets Phares
-            </h2>
+            <h2 class="font-serif-title text-3xl sm:text-4xl font-medium text-[var(--text-primary)]">Des idées mises en service</h2>
+            <p class="text-sm text-[var(--text-secondary)] mt-1">Apprendre, préparer des données, chercher, jouer : quatre terrains pour construire des outils qui servent.</p>
           </div>
 
-          <!-- A. 4 Projets Principaux (Format texte pur, épuré et percutant) -->
           <div class="flex flex-col gap-6">
-
-            <!-- Projet 1 : XoNet -->
             <div class="project-card rounded-2xl border border-[var(--border)] p-6 sm:p-8 flex flex-col gap-4 reveal">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <span
-                  class="text-xs px-2.5 py-0.5 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20 font-mono-code font-medium">
-                  NLP & Machine Learning · Club AIoT IFRI
-                </span>
-                <span class="text-xs text-[var(--text-tertiary)] font-mono-code">En cours (Actif)</span>
+                <span class="text-xs px-2.5 py-0.5 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20 font-mono-code font-medium">IA · Éducation</span>
+                <span class="text-xs text-[var(--text-tertiary)] font-mono-code">Application web</span>
               </div>
-              <div>
-                <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]">
-                  XoNet — Classification de sentiment & Traitement du Fɔngbe
-                </h3>
-              </div>
-              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-                Les outils d'analyse textuelle ignorent la plupart des langues africaines sous-dotées comme le fon,
-                faute de données annotées suffisantes. XoNet comble ce vide avec un classifieur de sentiment et un
-                traducteur fon-français entraîné sur un corpus parallèle de 87 126 lignes. Pour traiter le fort
-                déséquilibre des classes, le pipeline combine vectorisation TF-IDF, rééquilibrage par SMOTE et un modèle
-                d'ensemble en Soft Voting.
-              </p>
-              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]">
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Python</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Scikit-Learn</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">SMOTE</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Pandas</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">NLP</span>
-              </div>
-              <div class="pt-2 flex items-center gap-4 text-xs font-semibold text-[var(--accent)]">
-                <a href="https://github.com/ElFuegoX" target="_blank" rel="noopener noreferrer"
-                  class="hover:underline flex items-center gap-1">
-                  <span class="material-symbols-outlined text-sm">code</span> Code source GitHub
-                </a>
-              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]"><a href="https://learnquiz-frontend.onrender.com" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent)]">LearnQuiz — Plateforme éducative par l’IA</a></h3>
+              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">Transforme des cours au format PDF ou Markdown en quiz interactifs et en résumés grâce à l’API Gemini. L’application associe un frontend React 18 avec TypeScript, Zustand et Vite à un backend FastAPI utilisant PostgreSQL et SQLAlchemy.</p>
+              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]"><span class="dock-pill">React</span><span class="dock-pill">TypeScript</span><span class="dock-pill">FastAPI</span><span class="dock-pill">PostgreSQL</span><span class="dock-pill">Gemini API</span></div>
             </div>
 
-            <!-- Projet 2 : VoiceNote -->
             <div class="project-card rounded-2xl border border-[var(--border)] p-6 sm:p-8 flex flex-col gap-4 reveal">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <span
-                  class="text-xs px-2.5 py-0.5 rounded-full bg-orange-500/10 text-[var(--accent)] border border-orange-500/20 font-mono-code font-medium">
-                  Speech-to-Text & Web Architecture · Personnel
-                </span>
-                <span class="text-xs text-emerald-400 font-mono-code">● Déployé en production</span>
+                <span class="text-xs px-2.5 py-0.5 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20 font-mono-code font-medium">Data · IA générative</span>
+                <span class="text-xs text-[var(--text-tertiary)] font-mono-code">En cours</span>
               </div>
-              <div>
-                <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]">
-                  VoiceNote — Transcription vocale instantanée & PWA
-                </h3>
-              </div>
-              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-                Prendre une note vocale doit être aussi rapide que de parler. VoiceNote est une Progressive Web App
-                (PWA) utilisable immédiatement, sans inscription, avec isolation locale des notes par appareil. La
-                transcription audio s'appuie sur Whisper via Groq Cloud (latence record d'environ 300 ms) et intègre un
-                fallback local sur Faster-Whisper afin de garantir la disponibilité même en cas d'instabilité réseau.
-              </p>
-              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]">
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">React 18</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">TypeScript</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Vite</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">FastAPI</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Groq Whisper</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Tailwind CSS</span>
-              </div>
-              <div class="pt-2 flex items-center gap-4 text-xs font-semibold text-[var(--accent)]">
-                <a href="https://voice-note-ebon.vercel.app" target="_blank" rel="noopener noreferrer"
-                  class="hover:underline flex items-center gap-1">
-                  <span class="material-symbols-outlined text-sm">open_in_new</span> voice-note-ebon.vercel.app
-                </a>
-                <a href="https://github.com/ElFuegoX" target="_blank" rel="noopener noreferrer"
-                  class="hover:underline flex items-center gap-1 text-[var(--text-secondary)]">
-                  <span class="material-symbols-outlined text-sm">code</span> GitHub
-                </a>
-              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]"><a href="https://dataprep-frontend.vercel.app" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent)]">Dataprep — Assistant de prétraitement</a></h3>
+              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">Explore automatiquement des jeux de données tabulaires, détecte les anomalies et propose des recommandations assistées par un LLM.</p>
+              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]"><span class="dock-pill">Python</span><span class="dock-pill">Pandas</span><span class="dock-pill">LLM</span><span class="dock-pill">Data Analysis</span></div>
             </div>
 
-            <!-- Projet 3 : Lex & BRVM Copilot -->
             <div class="project-card rounded-2xl border border-[var(--border)] p-6 sm:p-8 flex flex-col gap-4 reveal">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <span
-                  class="text-xs px-2.5 py-0.5 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/20 font-mono-code font-medium">
-                  RAG Avancé & Systèmes Décisionnels · Personnel
-                </span>
-                <span class="text-xs text-[var(--text-tertiary)] font-mono-code">Prototype / En cours</span>
+                <span class="text-xs px-2.5 py-0.5 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20 font-mono-code font-medium">Agents autonomes · Recherche</span>
+                <a class="text-xs text-[var(--text-tertiary)] font-mono-code hover:text-[var(--accent)]" href="https://github.com/MaximusDonald/crew-search-agent" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
-              <div>
-                <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]">
-                  Lex & BRVM Copilot — RAG Réglementaire & Financier
-                </h3>
-              </div>
-              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-                L'accès aux textes juridiques (Code du Numérique béninois) et aux états financiers des entreprises de la
-                zone UEMOA est freiné par des centaines de pages de documents PDF complexes. Ce système RAG implémente
-                une recherche hybride (BM25 + embeddings denses) et du reranking pour extraire articles de lois et
-                ratios financiers sans hallucination, avec citation systématique des sources officielles.
-              </p>
-              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]">
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Python</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">LangChain</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">FAISS</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">FastAPI</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Groq API</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Next.js</span>
-              </div>
-              <div class="pt-2 flex items-center gap-4 text-xs font-semibold text-[var(--accent)]">
-                <a href="https://github.com/ElFuegoX" target="_blank" rel="noopener noreferrer"
-                  class="hover:underline flex items-center gap-1">
-                  <span class="material-symbols-outlined text-sm">code</span> Dépôt GitHub
-                </a>
-              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]">Crew Search Agent — Assistant de recherche web</h3>
+              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">Orchestre des agents autonomes pour effectuer des recherches sémantiques et produire des rapports de synthèse, avec une intégration locale de Llama 70B.</p>
+              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]"><span class="dock-pill">CrewAI</span><span class="dock-pill">LangChain</span><span class="dock-pill">Llama 70B</span></div>
             </div>
 
-            <!-- Projet 4 : Dimension AC -->
             <div class="project-card rounded-2xl border border-[var(--border)] p-6 sm:p-8 flex flex-col gap-4 reveal">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <span
-                  class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-mono-code font-medium">
-                  Plateformes Full-Stack en Production · Dimension AC
-                </span>
-                <span class="text-xs text-emerald-400 font-mono-code">● En production</span>
+                <span class="text-xs px-2.5 py-0.5 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20 font-mono-code font-medium">Deep Learning · Échecs</span>
+                <span class="text-xs text-[var(--text-tertiary)] font-mono-code">Projet personnel</span>
               </div>
-              <div>
-                <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]">
-                  Dimension AC — DM Arena & DM Partners
-                </h3>
-              </div>
-              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-                Conception et déploiement des infrastructures web de la marque de vêtements Dimension AC sous deux
-                plateformes dédiées :<br />
-                • <strong>DM Arena</strong> : Plateforme événementielle gérant la billetterie et le suivi en
-                direct.<br />
-                • <strong>DM Partners</strong> : Marketplace vendeurs permettant aux partenaires commerciaux de gérer
-                leur boutique et de suivre leurs ventes en totale autonomie.
-              </p>
-              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]">
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">React</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Next.js</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">TypeScript</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">FastAPI</span>
-                <span class="px-2.5 py-1 rounded bg-[var(--bg-body)] border border-[var(--border)]">Supabase</span>
-              </div>
-              <div class="pt-2 flex flex-wrap items-center gap-4 text-xs font-semibold text-[var(--accent)]">
-                <a href="https://dm-arena1.vercel.app" target="_blank" rel="noopener noreferrer"
-                  class="hover:underline flex items-center gap-1">
-                  <span class="material-symbols-outlined text-sm">open_in_new</span> dm-arena1.vercel.app
-                </a>
-                <a href="https://dm-partners.store" target="_blank" rel="noopener noreferrer"
-                  class="hover:underline flex items-center gap-1">
-                  <span class="material-symbols-outlined text-sm">open_in_new</span> dm-partners.store
-                </a>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- B. Autres Réalisations (Format Compact) -->
-          <div class="flex flex-col gap-4 pt-4 reveal">
-            <h4 class="text-sm font-semibold uppercase tracking-wider text-[var(--text-tertiary)] font-mono-code">
-              Autres Réalisations & Expérimentations
-            </h4>
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <!-- Item 1: n8n -->
-              <div
-                class="p-5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between gap-3">
-                <div class="flex flex-col gap-1.5">
-                  <span class="text-xs font-bold text-[var(--text-primary)]">Automatisations & IA (n8n)</span>
-                  <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                    Pipelines de classification d'e-mails (NovekAI), alertes Telegram de taux de change, veille eBay
-                    OAuth2 et intégration LLM.
-                  </p>
-                </div>
-                <div class="flex flex-wrap gap-1 font-mono-code text-[11px] text-[var(--text-tertiary)]">
-                  <span>#n8n</span> · <span>#LLMs</span> · <span>#Webhooks</span>
-                </div>
-              </div>
-
-              <!-- Item 2: 100 Days of ML -->
-              <div
-                class="p-5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between gap-3">
-                <div class="flex flex-col gap-1.5">
-                  <span class="text-xs font-bold text-[var(--text-primary)]">100 Days of ML Challenge</span>
-                  <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                    Implémentation et entraînement de 100 algorithmes Machine & Deep Learning : régression, BERT, GPT et
-                    architectures GANs.
-                  </p>
-                </div>
-                <a href="https://github.com/ElFuegoX/100DaysofML" target="_blank" rel="noopener noreferrer"
-                  class="text-xs font-medium text-[var(--accent)] hover:underline flex items-center gap-1 font-mono-code">
-                  <span>github.com/100DaysofML</span> →
-                </a>
-              </div>
-
-              <!-- Item 3: Thomas RAG -->
-              <div
-                class="p-5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between gap-3">
-                <div class="flex flex-col gap-1.5">
-                  <span class="text-xs font-bold text-[var(--text-primary)]">Thomas — RAG Biblique</span>
-                  <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                    Démonstrateur de recherche sémantique documentaire sur corpus textuel, déployé avec interface
-                    interactive sur Hugging Face Spaces.
-                  </p>
-                </div>
-                <a href="https://huggingface.co/spaces/ElFuegoX/Bible_bot" target="_blank" rel="noopener noreferrer"
-                  class="text-xs font-medium text-[var(--accent)] hover:underline flex items-center gap-1 font-mono-code">
-                  <span>HuggingFace Spaces</span> →
-                </a>
-              </div>
+              <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)]">ChessResNet — Moteur d’échecs supervisé</h3>
+              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">Réseau convolutif à deux têtes d’environ 7,2 millions de paramètres, entraîné sur 44 millions de positions avec optimisation GPU AMP FP16.</p>
+              <div class="flex flex-wrap gap-2 pt-1 font-mono-code text-xs text-[var(--text-tertiary)]"><span class="dock-pill">Python</span><span class="dock-pill">PyTorch</span><span class="dock-pill">Deep Learning</span><span class="dock-pill">GPU / AMP</span></div>
             </div>
           </div>
         </section>
-
         <div class="dashed-sep"></div>
 
         <!-- SECTION 3: SOCLE TECHNIQUE (STACK DOCK) -->
         <section class="flex flex-col gap-8 scroll-mt-20" id="stack">
           <div class="reveal">
-            <h2 class="font-serif-title text-3xl sm:text-4xl font-medium text-[var(--text-primary)]">Socle
-              Technique</h2>
-            <p class="text-sm text-[var(--text-secondary)] mt-1">Les outils que j'utilise au quotidien.</p>
+            <h2 class="font-serif-title text-3xl sm:text-4xl font-medium text-[var(--text-primary)]">Mon atelier</h2>
+            <p class="text-sm text-[var(--text-secondary)] mt-1">Un ensemble d’outils choisi selon le problème, de la donnée jusqu’à l’application.</p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -1056,9 +1008,11 @@
                 <span class="dock-pill">PyTorch</span>
                 <span class="dock-pill">Scikit-learn</span>
                 <span class="dock-pill">LangChain</span>
-                <span class="dock-pill">FAISS / RAG</span>
-                <span class="dock-pill">Pandas / NumPy</span>
-                <span class="dock-pill">TensorFlow</span>
+                <span class="dock-pill">XGBoost</span>
+                <span class="dock-pill">Pandas</span>
+                <span class="dock-pill">ChromaDB</span>
+                <span class="dock-pill">Gemini API</span>
+                <span class="dock-pill">CrewAI</span>
               </div>
             </div>
 
@@ -1067,15 +1021,13 @@
               class="flex flex-col gap-3 p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] reveal stagger-2">
               <div class="flex items-center gap-2 pb-2 border-b border-[var(--border)]">
                 <span class="text-lg">🌐</span>
-                <span class="text-xs font-bold uppercase tracking-wider text-[var(--text-primary)]">Frontend</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-[var(--text-primary)]">Langages & frontend</span>
               </div>
               <div class="dock-container pt-1">
                 <span class="dock-pill">React 18</span>
-                <span class="dock-pill">Next.js</span>
+                <span class="dock-pill">JavaScript</span>
                 <span class="dock-pill">TypeScript</span>
-                <span class="dock-pill">Tailwind CSS</span>
                 <span class="dock-pill">Vite</span>
-                <span class="dock-pill">Figma</span>
               </div>
             </div>
 
@@ -1088,11 +1040,11 @@
               </div>
               <div class="dock-container pt-1">
                 <span class="dock-pill">FastAPI</span>
-                <span class="dock-pill">Supabase</span>
+                <span class="dock-pill">Laravel</span>
+                <span class="dock-pill">Django</span>
                 <span class="dock-pill">PostgreSQL</span>
-                <span class="dock-pill">Node.js</span>
-                <span class="dock-pill">REST APIs</span>
-                <span class="dock-pill">n8n</span>
+                <span class="dock-pill">SQL</span>
+                <span class="dock-pill">C/C++</span>
               </div>
             </div>
 
@@ -1101,15 +1053,15 @@
               class="flex flex-col gap-3 p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] reveal stagger-4">
               <div class="flex items-center gap-2 pb-2 border-b border-[var(--border)]">
                 <span class="text-lg">🔧</span>
-                <span class="text-xs font-bold uppercase tracking-wider text-[var(--text-primary)]">DevOps</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-[var(--text-primary)]">Certifications & langues</span>
               </div>
               <div class="dock-container pt-1">
                 <span class="dock-pill">Git / GitHub</span>
                 <span class="dock-pill">Docker</span>
-                <span class="dock-pill">GitHub Actions</span>
-                <span class="dock-pill">Linux / Bash</span>
-                <span class="dock-pill">Vercel</span>
-                <span class="dock-pill">Render</span>
+                <span class="dock-pill">Kaggle · Python, Pandas, SQL</span>
+                <span class="dock-pill">Sololearn · Advanced Python</span>
+                <span class="dock-pill">Français · Courant</span>
+                <span class="dock-pill">English · Intermediate</span>
               </div>
             </div>
           </div>
@@ -1120,178 +1072,49 @@
         <!-- SECTION 4: PARCOURS & EXPÉRIENCES (TIMELINE ALTERNÉE DE PART ET D'AUTRE) -->
         <section class="flex flex-col gap-10 scroll-mt-20" id="parcours">
           <div class="reveal">
-            <h2 class="font-serif-title text-3xl sm:text-4xl font-medium text-[var(--text-primary)]">Parcours &
-              Expériences</h2>
-            <p class="text-sm text-[var(--text-secondary)] mt-1">Expériences professionnelles et académiques.</p>
+            <h2 class="font-serif-title text-3xl sm:text-4xl font-medium text-[var(--text-primary)]">Repères</h2>
+            <p class="text-sm text-[var(--text-secondary)] mt-1">Expériences, résultats et apprentissages qui façonnent mon parcours.</p>
           </div>
-
-          <!-- Alternating Timeline Container -->
           <div class="relative py-4" id="timeline-wrapper">
-            <!-- Central Spine (Desktop) / Left Line (Mobile) -->
-            <div
-              class="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-transparent via-[var(--border)] to-transparent opacity-60">
-            </div>
-            <!-- Dynamic Glowing Laser Spine (Scroll-driven progress) -->
-            <div id="timeline-laser"
-              class="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 w-[2px] h-0 bg-gradient-to-b from-[var(--accent)] via-[var(--flame)] to-[var(--accent)] shadow-[0_0_14px_var(--glow)] pointer-events-none rounded-full transition-all duration-100 ease-out z-0">
-            </div>
-
+            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-transparent via-[var(--border)] to-transparent opacity-60"></div>
+            <div id="timeline-laser" class="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 w-[2px] h-0 bg-gradient-to-b from-[var(--accent)] via-[var(--flame)] to-[var(--accent)] shadow-[0_0_14px_var(--glow)] pointer-events-none rounded-full transition-all duration-100 ease-out z-0"></div>
             <div class="flex flex-col gap-12 sm:gap-14">
-
-              <!-- Item 1: NovekAI (LEFT) -->
               <div class="timeline-item relative flex flex-col md:flex-row items-center w-full">
-                <!-- Center Dot -->
-                <div
-                  class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow">
-                </div>
-
-                <!-- Content Card (Left on Desktop) -->
+                <div class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow"></div>
                 <div class="timeline-card w-full md:w-[46%] ml-10 md:ml-0 md:mr-auto pl-2 md:pl-0 md:pr-8">
-                  <div
-                    class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
-                    <div class="flex flex-wrap items-center justify-between gap-1">
-                      <span
-                        class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">Juin
-                        2026 – Juillet 2026</span>
-                      <span
-                        class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">Stage
-                        ML</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Machine Learning Intern · NovekAI</h3>
-                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">
-                      <strong>Pipeline ML & Analyse prédictive :</strong> Conception d'un pipeline complet de
-                      modélisation sur des données événementielles : ingestion, nettoyage, ingénierie de features
-                      (indicateurs de performance historiques, cotes probabilistes) et entraînement de modèles de
-                      classification et ranking.<br />
-                      <strong>Automatisation :</strong> Chatbot interne et automatisation du traitement des e-mails par
-                      LLM via n8n.
-                    </p>
-                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]">
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Python</span>
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Pandas</span>
-                      <span
-                        class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Scikit-Learn</span>
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">n8n</span>
-                    </div>
+                  <div class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-1"><span class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">Juin – Juillet 2026</span><span class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">Stage</span></div>
+                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Stagiaire développeur IA · Rightcom</h3>
+                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">Conception d’un chatbot interne basé sur le RAG pour faciliter l’accès aux procédures du service Qualité et Performance. Mise en place d’un système de gestion des rôles (RBAC) et synchronisation automatique avec Google Drive.</p>
+                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]"><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">RAG</span><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">RBAC</span><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Google Drive API</span></div>
                   </div>
                 </div>
               </div>
-
-              <!-- Item 2: Dimension AC (RIGHT) -->
               <div class="timeline-item relative flex flex-col md:flex-row items-center w-full">
-                <!-- Center Dot -->
-                <div
-                  class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow">
-                </div>
-
-                <!-- Content Card (Right on Desktop) -->
+                <div class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow"></div>
                 <div class="timeline-card w-full md:w-[46%] ml-10 md:ml-auto pl-2 md:pl-8">
-                  <div
-                    class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
-                    <div class="flex flex-wrap items-center justify-between gap-1">
-                      <span
-                        class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">2025
-                        – 2026</span>
-                      <span
-                        class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">Leadership
-                        Tech</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Co-Directeur Technique · Dimension AC</h3>
-                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">
-                      <strong>Architecture logicielle :</strong> Conception de bout en bout des plateformes numériques
-                      de la marque : DM Arena (billetterie & live) et DM Partners (marketplace vendeurs).<br />
-                      <strong>Pilotage :</strong> Coordination des développeurs, revues de code, CI/CD, déploiement sur
-                      Vercel et Supabase.
-                    </p>
-                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]">
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Next.js</span>
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">FastAPI</span>
-                      <span
-                        class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Supabase</span>
-                    </div>
+                  <div class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-1"><span class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">Mai – Juin 2026</span><span class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">13ᵉ place nationale</span></div>
+                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Hackathon DataTour 2026 · Bénin</h3>
+                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">Projet de détection de fraude Mobile Money évalué sur des transactions réelles, avec un score PRAUC de 0,35597545. Architecture hybride associant XGBoost et régression logistique, complétée par l’analyse des graphes de transactions.</p>
+                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]"><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">XGBoost</span><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Scikit-learn</span><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Analyse de graphes</span></div>
                   </div>
                 </div>
               </div>
-
-              <!-- Item 3: IndabaX Bénin (LEFT) -->
               <div class="timeline-item relative flex flex-col md:flex-row items-center w-full">
-                <!-- Center Dot -->
-                <div
-                  class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow">
-                </div>
-
-                <!-- Content Card (Left on Desktop) -->
+                <div class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow"></div>
                 <div class="timeline-card w-full md:w-[46%] ml-10 md:ml-0 md:mr-auto pl-2 md:pl-0 md:pr-8">
-                  <div
-                    class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
-                    <div class="flex flex-wrap items-center justify-between gap-1">
-                      <span
-                        class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">2024
-                        – 2026</span>
-                      <span
-                        class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">Bénévolat
-                        IA</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Organisateur bénévole · IndabaX Bénin</h3>
-                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">
-                      <strong>Engagement & Continuité :</strong> Participant assidu 2024/2025, puis intégré au comité
-                      d'organisation 2026.<br />
-                      <strong>Logistique & Opérations :</strong> Accueil des boursiers, hébergements, déplacements et
-                      support direct lors des plénières et ateliers pratiques.
-                    </p>
-                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]">
-                      <span
-                        class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Logistique</span>
-                      <span
-                        class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Opérations</span>
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">IndabaX</span>
-                    </div>
+                  <div class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-1"><span class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">2024 – Aujourd’hui</span><span class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">Formation</span></div>
+                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Licence en informatique, option IA · IFRI – UAC</h3>
+                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">Études en intelligence artificielle à l’Institut de Formation et de Recherche en Informatique (IFRI), Université d’Abomey-Calavi.</p>
+                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]"><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Intelligence artificielle</span><span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Informatique</span></div>
                   </div>
                 </div>
               </div>
-
-              <!-- Item 4: IFRI UAC (RIGHT) -->
-              <div class="timeline-item relative flex flex-col md:flex-row items-center w-full">
-                <!-- Center Dot -->
-                <div
-                  class="timeline-dot absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[var(--bg-body)] border-2 border-[var(--accent)] z-10 flame-glow">
-                </div>
-
-                <!-- Content Card (Right on Desktop) -->
-                <div class="timeline-card w-full md:w-[46%] ml-10 md:ml-auto pl-2 md:pl-8">
-                  <div
-                    class="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col gap-2 shadow-sm">
-                    <div class="flex flex-wrap items-center justify-between gap-1">
-                      <span
-                        class="text-xs font-mono-code text-[var(--accent)] font-semibold uppercase tracking-wider">2024
-                        – 2027 (3ᵉ année)</span>
-                      <span
-                        class="text-[11px] font-mono-code text-[var(--text-tertiary)] bg-[var(--bg-body)] px-2 py-0.5 rounded border border-[var(--border)]">Formation</span>
-                    </div>
-                    <h3 class="text-lg font-bold text-[var(--text-primary)]">Licence Pro. Intelligence Artificielle ·
-                      IFRI</h3>
-                    <p class="text-xs text-[var(--text-tertiary)]">Université d'Abomey-Calavi (UAC)</p>
-                    <p class="text-xs text-[var(--text-secondary)] leading-relaxed mt-1">
-                      <strong>Cursus :</strong> Mathématiques appliquées (algèbre linéaire, probabilités, optimisation),
-                      algorithmique avancée, Machine & Deep Learning (NLP, Computer Vision) et génie logiciel.<br />
-                      <strong>Club AIoT :</strong> Membre actif — conception de pipelines NLP (projet XoNet) et ateliers
-                      techniques.
-                    </p>
-                    <div class="flex flex-wrap gap-1.5 pt-2 font-mono-code text-[11px] text-[var(--text-tertiary)]">
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Machine
-                        Learning</span>
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">Génie
-                        Logiciel</span>
-                      <span class="px-2 py-0.5 rounded bg-[var(--bg-body)] border border-[var(--border)]">IFRI</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
             </div>
           </div>
         </section>
-
         <!-- FOOTER & CONNECT HUB (Rounded 3XL, Grand Margin-Top, Lueur feutrée) -->
         <footer
           class="mt-24 pt-14 pb-16 px-6 sm:px-10 rounded-3xl border border-dashed border-[var(--accent)]/40 bg-[var(--bg-surface)]/40 backdrop-blur-sm flex flex-col items-center gap-8 text-center reveal relative shadow-lg">
@@ -1306,22 +1129,28 @@
             <h3 class="font-serif-title text-2xl sm:text-3xl font-medium text-[var(--text-primary)]">Restons en contact
             </h3>
             <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Toujours ouvert aux échanges passionnants, missions stimulantes et projets de recherche.
+              Pour échanger à propos de mes projets, de l'IA ou du développement logiciel.
             </p>
           </div>
 
           <!-- 3 Grandes Icônes Directes & Minimalistes -->
           <div class="flex flex-wrap justify-center items-center gap-5 sm:gap-8">
             <!-- Email -->
-            <a href="mailto:afagnibomelonjoanes@gmail.com"
+            <a href="mailto:donaldchogou@gmail.com"
               class="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:-translate-y-1.5 transition-all flex flex-col items-center gap-2 group w-32 sm:w-36 shadow-sm">
               <span
                 class="material-symbols-outlined text-3xl text-[var(--text-secondary)] group-hover:text-[var(--accent)] transition-colors">mail</span>
-              <span class="text-xs font-semibold text-[var(--text-primary)]">Email</span>
+              <span class="text-xs font-semibold text-[var(--text-primary)]">donaldchogou@gmail.com</span>
+            </a>
+
+            <a href="tel:+2290144452240"
+              class="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:-translate-y-1.5 transition-all flex flex-col items-center gap-2 group w-32 sm:w-36 shadow-sm">
+              <span class="material-symbols-outlined text-3xl text-[var(--text-secondary)] group-hover:text-[var(--accent)] transition-colors">call</span>
+              <span class="text-xs font-semibold text-[var(--text-primary)]">+229 01 44 45 22 40</span>
             </a>
 
             <!-- GitHub -->
-            <a href="https://github.com/ElFuegoX" target="_blank" rel="noopener noreferrer"
+            <a href="https://github.com/MaximusDonald" target="_blank" rel="noopener noreferrer"
               class="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:-translate-y-1.5 transition-all flex flex-col items-center gap-2 group w-32 sm:w-36 shadow-sm">
               <svg class="w-7 h-7 fill-[var(--text-secondary)] group-hover:fill-[var(--accent)] transition-colors"
                 viewBox="0 0 24 24">
@@ -1332,7 +1161,7 @@
             </a>
 
             <!-- LinkedIn -->
-            <a href="https://linkedin.com/in/melon-joanes-afagnibo" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.linkedin.com/in/donald-chogou-b44174354" target="_blank" rel="noopener noreferrer"
               class="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:-translate-y-1.5 transition-all flex flex-col items-center gap-2 group w-32 sm:w-36 shadow-sm">
               <svg class="w-7 h-7 fill-[var(--text-secondary)] group-hover:fill-[var(--accent)] transition-colors"
                 viewBox="0 0 24 24">
@@ -1346,9 +1175,9 @@
           <!-- Flip Reveal Signature -->
           <div class="text-xs text-[var(--text-tertiary)] flex items-center gap-1.5 flex-wrap justify-center pt-6">
             <span>Conçu & développé par</span>
-            <div class="name-reveal-container" title="Survolez pour révéler l'alias">
-              <span class="name-reveal-primary font-semibold text-[var(--accent)]">Mélon Joanès AFAGNIBO</span>
-              <span class="name-reveal-alias font-semibold text-[var(--accent)]">ElFuegoX</span>
+            <div class="name-reveal-container" title="Profil GitHub">
+              <span class="name-reveal-primary font-semibold text-[var(--accent)]">Donald Chogou</span>
+              <span class="name-reveal-alias font-semibold text-[var(--accent)]">MaximusDonald</span>
             </div>
             <span>· © 2026</span>
           </div>
@@ -1511,7 +1340,7 @@
         document.body.classList.add('light');
       }
 
-      const logoSrc = isDark ? 'logo_mj.jpg' : 'logo_mj_light.png';
+      const logoSrc = isDark ? 'logo_cd.png' : 'logo_cd_light.png';
       if (logoDesktop) logoDesktop.src = logoSrc;
       if (logoMobile) logoMobile.src = logoSrc;
       if (siteFavicon) siteFavicon.href = logoSrc;
@@ -1586,55 +1415,7 @@
       });
     });
 
-    // 6. Photo Lightbox Modal
-    const photoModal = document.getElementById('photo-modal');
-    const openPhotoBtn = document.getElementById('open-photo-modal');
-    const closePhotoBtn = document.getElementById('close-photo-modal');
-
-    if (photoModal && openPhotoBtn) {
-      const openModal = () => {
-        photoModal.classList.remove('hidden');
-        photoModal.classList.add('flex');
-        document.body.style.overflow = 'hidden';
-      };
-      const closeModal = () => {
-        photoModal.classList.add('hidden');
-        photoModal.classList.remove('flex');
-        document.body.style.overflow = '';
-      };
-
-      openPhotoBtn.addEventListener('click', openModal);
-      if (closePhotoBtn) closePhotoBtn.addEventListener('click', closeModal);
-      photoModal.addEventListener('click', (e) => {
-        if (e.target === photoModal) closeModal();
-      });
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !photoModal.classList.contains('hidden')) {
-          closeModal();
-        }
-      });
-    }
   </script>
-
-  <!-- Photo Lightbox Modal Structure -->
-  <dialog id="photo-modal"
-    class="fixed inset-0 z-50 items-center justify-center p-4 sm:p-6 bg-black/85 backdrop-blur-md transition-opacity duration-300">
-    <div
-      class="relative max-w-xl w-full bg-[var(--bg-surface)] border border-[var(--border)] rounded-3xl p-3 sm:p-4 shadow-2xl flex flex-col items-center animate-in fade-in zoom-in-95 duration-200">
-      <button id="close-photo-modal" type="button" aria-label="Fermer"
-        onclick="document.getElementById('photo-modal').close()"
-        class="absolute -top-3 -right-3 w-10 h-10 rounded-full bg-[var(--bg-surface)] border border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--accent)] hover:border-[var(--accent)] flex items-center justify-center transition-colors shadow-xl z-20 cursor-pointer">
-        <span class="material-symbols-outlined text-xl">close</span>
-      </button>
-      <div class="w-full max-h-[78vh] overflow-hidden rounded-2xl flex items-center justify-center bg-black/30">
-        <img src="moiIndaba.jpeg" alt="Mélon Joanès AFAGNIBO"
-          class="w-full h-auto max-h-[78vh] object-contain rounded-2xl" />
-      </div>
-      <div class="w-full flex items-center justify-between px-2 pt-3">
-        <p class="text-sm font-medium text-[var(--text-primary)]">Mélon Joanès AFAGNIBO</p>
-      </div>
-    </div>
-  </dialog>
 
   <!-- CV Viewer Modal Structure (Option C) -->
   <dialog id="cv-modal"
@@ -1652,16 +1433,16 @@
           </div>
           <div>
             <h3 class="text-base font-bold text-[var(--text-primary)]">Curriculum Vitae</h3>
-            <p class="text-xs font-mono-code text-[var(--text-tertiary)]">Mélon Joanès AFAGNIBO</p>
+            <p class="text-xs font-mono-code text-[var(--text-tertiary)]">Donald Chogou</p>
           </div>
         </div>
         <div class="flex items-center gap-2">
-          <a href="CV_Melon_Joanes_AFAGNIBO_FR.pdf" download="CV_Melon_Joanes_AFAGNIBO_FR.pdf"
+          <a href="CV_Donald_Chogou.pdf" download="CV_Donald_Chogou.pdf"
             class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[var(--bg-surface-hover)] hover:opacity-90 text-[var(--text-primary)] text-xs font-medium border border-[var(--border)] transition-all">
             <span class="material-symbols-outlined text-sm">download</span>
             <span>Version FR</span>
           </a>
-          <a href="CV_Melon_Joanes_AFAGNIBO_EN.pdf" download="CV_Melon_Joanes_AFAGNIBO_EN.pdf"
+          <a href="CV_Donald_Chogou_en.pdf" download="CV_Donald_Chogou_en.pdf"
             class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[var(--accent)] hover:opacity-90 text-white text-xs font-medium transition-all shadow-sm">
             <span class="material-symbols-outlined text-sm">download</span>
             <span>Version EN</span>
@@ -1676,10 +1457,10 @@
       <!-- Cadre d'affichage du PDF -->
       <div
         class="w-full h-[68vh] sm:h-[74vh] bg-[var(--bg-body)] rounded-2xl overflow-hidden border border-[var(--border)] relative">
-        <iframe src="CV_Melon_Joanes_AFAGNIBO_EN.pdf#view=FitH" class="w-full h-full rounded-2xl" frameborder="0">
+        <iframe src="CV_Donald_Chogou_en.pdf#view=FitH" class="w-full h-full rounded-2xl" frameborder="0">
           <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center gap-3">
             <p class="text-sm text-[var(--text-primary)]">Aperçu direct non disponible sur ce navigateur.</p>
-            <a href="CV_Melon_Joanes_AFAGNIBO_EN.pdf" download="CV_Melon_Joanes_AFAGNIBO_EN.pdf"
+            <a href="CV_Donald_Chogou_en.pdf" download="CV_Donald_Chogou_en.pdf"
               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--accent)] text-white text-xs font-medium shadow-md">
               <span class="material-symbols-outlined text-sm">download</span>
               <span>Télécharger le CV</span>
@@ -1690,12 +1471,12 @@
 
       <!-- Action Téléchargement Mobile -->
       <div class="flex sm:hidden items-center gap-2 pt-1">
-        <a href="CV_Melon_Joanes_AFAGNIBO_FR.pdf" download="CV_Melon_Joanes_AFAGNIBO_FR.pdf"
+        <a href="CV_Donald_Chogou.pdf" download="CV_Donald_Chogou.pdf"
           class="flex-1 py-2.5 rounded-xl bg-[var(--bg-surface-hover)] border border-[var(--border)] text-[var(--text-primary)] text-xs font-semibold flex items-center justify-center gap-1.5">
           <span class="material-symbols-outlined text-base">download</span>
           <span>FR</span>
         </a>
-        <a href="CV_Melon_Joanes_AFAGNIBO_EN.pdf" download="CV_Melon_Joanes_AFAGNIBO_EN.pdf"
+        <a href="CV_Donald_Chogou_en.pdf" download="CV_Donald_Chogou_en.pdf"
           class="flex-1 py-2.5 rounded-xl bg-[var(--accent)] text-white text-xs font-semibold flex items-center justify-center gap-1.5">
           <span class="material-symbols-outlined text-base">download</span>
           <span>EN</span>
