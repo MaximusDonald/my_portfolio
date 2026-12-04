@@ -26,7 +26,7 @@ window.SKILLS = {
 window.DOMAINS = [
   { id: 'all',    fr: 'Tous', en: 'All' },
   { id: 'llm',    fr: 'LLM & RAG', en: 'LLM & RAG' },
-  { id: 'nlp',    fr: 'Langues africaines', en: 'African languages' },
+  { id: 'nlp',    fr: 'Traitement des langues', en: 'Language processing' },
   { id: 'vision', fr: 'Vision & robotique', en: 'Vision & robotics' },
   { id: 'ml',     fr: 'ML & données', en: 'ML & data' },
   { id: 'games',  fr: 'IA de jeu', en: 'Game AI' }
@@ -34,7 +34,7 @@ window.DOMAINS = [
 
 window.PROJECTS = [
   {
-    id: 'ece', featured: true, domains: ['llm'], year: '2026',
+    id: 'ece', featured: true, domains: ['llm', 'nlp'], year: '2026',
     skills: ['python', 'rag', 'llm', 'vector', 'fastapi', 'react', 'postgres', 'docker'],
     title: { fr: 'ECO-Compliance Engine', en: 'ECO-Compliance Engine' },
     kind: { fr: 'Audit juridique par RAG', en: 'Legal audit with RAG' },
@@ -97,39 +97,6 @@ window.PROJECTS = [
     },
     stack: ['PyTorch', 'SentencePiece', 'sacreBLEU', 'FastAPI', 'Google Colab'],
     links: [], private: true
-  },
-  {
-    id: 'xonet', featured: true, domains: ['nlp'], year: '2026',
-    skills: ['python', 'sklearn', 'nlp'],
-    title: { fr: 'XoNet', en: 'XoNet' },
-    kind: { fr: 'Analyse de sentiment en fongbé', en: 'Sentiment analysis for Fon' },
-    role: { fr: 'Projet d’équipe · IFRI-AI-Classes', en: 'Team project · IFRI-AI-Classes' },
-    summary: {
-      fr: 'Classe une phrase en fongbé comme neutre, négative ou positive. Le corpus fusionne trois sources (dialogues, traductions, textes littéraires) et l’application propose un clavier pour les caractères ɛ, ɔ, ɖ.',
-      en: 'Classifies a Fon sentence as neutral, negative or positive. The corpus merges three sources (dialogues, translations, literary texts) and the app ships a keyboard for the ɛ, ɔ, ɖ characters.'
-    },
-    highlights: {
-      fr: ['Combiner n-grammes de caractères et de mots capte les tons et diacritiques propres au fongbé.',
-           '+5,3 points de F1 macro sans toucher au corpus, uniquement par la représentation.',
-           'API REST qui renvoie la classe, la confiance et la répartition des probabilités.'],
-      en: ['Mixing character and word n-grams captures the tones and diacritics specific to Fon.',
-           '+5.3 macro-F1 points without changing the corpus, from the representation alone.',
-           'REST API returning the class, the confidence and the probability split.']
-    },
-    chart: {
-      fr: 'F1 macro sur 13 069 phrases de test', en: 'Macro F1 on 13,069 test sentences', max: 80, unit: '%',
-      items: [ { label: 'V1 · vote', labelEn: 'V1 · voting', value: 65.2 }, { label: 'V2 · SVC', value: 66.59 }, { label: 'V3 · hybride', labelEn: 'V3 · hybrid', value: 70.51, best: true } ]
-    },
-    metrics: [
-      { value: 87126, fr: 'phrases fongbé annotées', en: 'annotated Fon sentences' },
-      { value: 75.39, decimals: 2, suffix: ' %', fr: 'd’exactitude sur le jeu de test', en: 'test accuracy' }
-    ],
-    pipeline: {
-      fr: ['Fusion de 3 corpus', 'Annotation en 3 classes', 'TF-IDF caractères + mots', 'LinearSVC calibré', 'API et interface web'],
-      en: ['Merge of 3 corpora', '3-class annotation', 'Character + word TF-IDF', 'Calibrated LinearSVC', 'API and web interface']
-    },
-    stack: ['Scikit-learn', 'TF-IDF', 'LinearSVC', 'Flask'],
-    links: [{ fr: 'Code source', en: 'Source code', url: 'https://github.com/IFRI-AI-Classes/XoNet' }]
   },
   {
     id: 'rightcom', featured: true, domains: ['llm'], year: '2026',
@@ -456,5 +423,5 @@ window.COMMUNITY = [
   { title: { fr: 'Build with AI 2026', en: 'Build with AI 2026' },
     text: { fr: 'Ateliers Google Developer Groups sur Gemini et les outils d’IA de Google.', en: 'Google Developer Groups workshops on Gemini and Google’s AI tools.' } },
   { title: { fr: 'Club IA & IoT · IFRI', en: 'AI & IoT Club · IFRI' },
-    text: { fr: 'Projets d’équipe en robotique et en traitement des langues béninoises.', en: 'Team projects in robotics and Beninese language processing.' } }
+    text: { fr: 'Projet d’équipe en robotique : le bras joueur d’échecs.', en: 'Team robotics project: the chess-playing arm.' } }
 ];

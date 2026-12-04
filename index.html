@@ -8,14 +8,14 @@
   <style>
     html,
     body {
-      background-color: #071b19;
-      color: #f1f2e9;
+      background-color: #0e1220;
+      color: #e9ecf5;
     }
 
     html.light,
     html.light body {
-      background-color: #f2efe5 !important;
-      color: #17342e !important;
+      background-color: #f4f5f9 !important;
+      color: #1a2140 !important;
     }
 
     html.light #logo-mobile,
@@ -31,11 +31,11 @@
       if (isLight) {
         html.classList.remove('dark');
         html.classList.add('light');
-        html.style.backgroundColor = '#f2efe5';
+        html.style.backgroundColor = '#f4f5f9';
       } else {
         html.classList.remove('light');
         html.classList.add('dark');
-        html.style.backgroundColor = '#071b19';
+        html.style.backgroundColor = '#0e1220';
       }
     })();
   </script>
@@ -60,7 +60,7 @@
   <meta property="og:description"
     content="Étudiant en intelligence artificielle à l'IFRI · Développement full-stack · NLP · Agents autonomes · Modélisation prédictive" />
   <meta property="og:locale" content="fr_FR" />
-  <meta property="og:image" content="https://maximusdonald.github.io/my_portfolio/moiIndaba.jpeg" />
+  <meta property="og:image" content="https://maximusdonald.github.io/my_portfolio/profil.jpg" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -269,7 +269,7 @@
 
     html:not(.dark) #ambient-spotlight,
     html.light #ambient-spotlight {
-      background: radial-gradient(750px circle at var(--cursor-x, 50vw) var(--cursor-y, 40vh), rgba(14, 165, 233, 0.18), transparent 68%) !important;
+      background: radial-gradient(750px circle at var(--cursor-x, 50vw) var(--cursor-y, 40vh), rgba(52, 70, 184, 0.08), transparent 68%) !important;
     }
 
     /* Dock styling for stack (Silky Spring Effect) */
@@ -542,50 +542,50 @@
   <link rel="stylesheet" href="css/tailwind.css" />
   <link rel="stylesheet" href="assets/app.css" />
   <style>
-    /* Direction artistique : carnet de laboratoire, entre végétal profond et cuivre clair. */
+    /* Direction artistique : indigo profond (inspiré des teintures indigo d'Afrique de l'Ouest) et laiton doux. */
     :root {
-      --bg-body: #071b19;
-      --bg-surface: #0d2925;
-      --bg-surface-hover: #143a34;
-      --border: #244b43;
-      --border-accent: rgba(242, 184, 95, .5);
-      --text-primary: #f1f2e9;
-      --text-secondary: #b3c6bc;
-      --text-tertiary: #829a8f;
-      --accent: #52d6b2;
-      --accent-hover: #8ae6c9;
-      --flame: #f2b85f;
-      --glow: rgba(82, 214, 178, .18);
+      --bg-body: #0e1220;
+      --bg-surface: #151b2e;
+      --bg-surface-hover: #1d2540;
+      --border: #273152;
+      --border-accent: rgba(157, 176, 255, .45);
+      --text-primary: #e9ecf5;
+      --text-secondary: #a7b0c8;
+      --text-tertiary: #7b84a0;
+      --accent: #9db0ff;
+      --accent-hover: #bccaff;
+      --flame: #e2b867;
+      --glow: rgba(157, 176, 255, .16);
     }
 
     html.light,
     html.light body {
-      --bg-body: #f2efe5 !important;
-      --bg-surface: #fbfaf5 !important;
-      --bg-surface-hover: #e8e6d8 !important;
-      --border: #c9d5c9 !important;
-      --border-accent: rgba(16, 112, 91, .42) !important;
-      --text-primary: #17342e !important;
-      --text-secondary: #46635a !important;
-      --text-tertiary: #71877d !important;
-      --accent: #087e68 !important;
-      --accent-hover: #05634f !important;
-      --flame: #b97927 !important;
-      --glow: rgba(8, 126, 104, .14) !important;
+      --bg-body: #f4f5f9 !important;
+      --bg-surface: #ffffff !important;
+      --bg-surface-hover: #eaedf5 !important;
+      --border: #d8dce8 !important;
+      --border-accent: rgba(52, 70, 184, .4) !important;
+      --text-primary: #1a2140 !important;
+      --text-secondary: #4a5272 !important;
+      --text-tertiary: #6b7390 !important;
+      --accent: #3446b8 !important;
+      --accent-hover: #26358f !important;
+      --flame: #9a6a22 !important;
+      --glow: rgba(52, 70, 184, .10) !important;
     }
 
     body {
-      background-image: radial-gradient(ellipse at 82% 3%, rgba(82, 214, 178, .08), transparent 34%),
-        linear-gradient(rgba(135, 183, 163, .035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(135, 183, 163, .035) 1px, transparent 1px);
+      background-image: radial-gradient(ellipse at 82% 3%, rgba(157, 176, 255, .07), transparent 34%),
+        linear-gradient(rgba(157, 176, 255, .03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(157, 176, 255, .03) 1px, transparent 1px);
       background-size: auto, 44px 44px, 44px 44px;
       background-attachment: fixed;
     }
 
     html.light body {
-      background-image: radial-gradient(ellipse at 82% 3%, rgba(8, 126, 104, .08), transparent 34%),
-        linear-gradient(rgba(23, 52, 46, .035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(23, 52, 46, .035) 1px, transparent 1px);
+      background-image: radial-gradient(ellipse at 82% 3%, rgba(52, 70, 184, .05), transparent 34%),
+        linear-gradient(rgba(26, 33, 64, .03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26, 33, 64, .03) 1px, transparent 1px);
     }
 
     aside {
@@ -623,11 +623,11 @@
     }
     footer a { border-radius: .9rem !important; }
     .nav-link.active { border-left-width: 3px; border-radius: 0 999px 999px 0; }
-    ::selection { background: var(--flame) !important; color: #10241f !important; }
+    ::selection { background: var(--flame) !important; color: #0e1220 !important; }
     html.light ::selection,
-    html.light ::-moz-selection { background: rgba(8, 126, 104, .18) !important; color: #075b4d !important; }
+    html.light ::-moz-selection { background: rgba(52, 70, 184, .16) !important; color: #26358f !important; }
     .dark ::selection,
-    .dark ::-moz-selection { background: rgba(82, 214, 178, .24) !important; color: #a4f1d7 !important; }
+    .dark ::-moz-selection { background: rgba(157, 176, 255, .25) !important; color: #dce3ff !important; }
     #mobile-drawer { background-color: color-mix(in srgb, var(--bg-body) 94%, transparent) !important; }
     #mobile-menu-btn,
     #theme-toggle,
@@ -708,7 +708,7 @@
             <img id="logo-desktop" src="logo_cd.png" alt="Logo DC" class="w-10 h-10 rounded-xl object-cover border border-[var(--border)] group-hover:border-[var(--accent)] transition-all duration-300 flame-glow" />
           </a>
           <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border)] font-mono-code text-[11px] text-[var(--text-secondary)] shadow-sm" data-i18n-aria="footer.time" aria-label="Heure locale au Bénin">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
+            <span class="w-1.5 h-1.5 rounded-full pulse-dot" style="background: var(--flame)"></span>
             <span class="text-[var(--text-tertiary)]">BJ</span>
             <span id="live-clock" class="font-medium text-[var(--text-primary)]">--:--</span>
           </div>
@@ -801,12 +801,12 @@
               <a href="#projets" class="hero-cta"><span data-i18n="hero.cta">Voir les réalisations</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
             <figure class="hero-photo">
-              <img src="moiIndaba.jpeg" alt="Donald Chogou à IndabaX" data-i18n-alt="hero.photo" width="775" height="1104" />
+              <img src="profil.jpg" alt="Portrait de Donald Chogou" data-i18n-alt="hero.photo" width="800" height="1000" />
             </figure>
           </div>
           <div class="hero-facts">
             <div><span class="num" data-count="13" data-suffix="ᵉ" data-suffix-en="th">0</span><p data-i18n="hero.f1">au classement national du hackathon DataTour 2026</p></div>
-            <div><span class="num" data-count="87126">0</span><p data-i18n="hero.f2">phrases fongbé dans le corpus de XoNet</p></div>
+            <div><span class="num" data-count="640" data-prefix="~">0</span><p data-i18n="hero.f2">articles de loi indexés par ECO-Compliance Engine</p></div>
             <div><span class="num" data-count="20.35" data-decimals="2">0</span><p data-i18n="hero.f3">BLEU pour notre traducteur fongbé → français</p></div>
           </div>
         </section>
@@ -816,7 +816,7 @@
           <div class="sec-head reveal">
             <div>
               <h2 class="sec-title" data-i18n="projects.title">Des idées mises en service</h2>
-              <p class="sec-lead" data-i18n="projects.lead">Quatorze projets où l’IA fait le travail principal. Ouvrez une carte pour voir le pipeline, les résultats et le code.</p>
+              <p class="sec-lead" data-i18n="projects.lead">Treize projets où l’IA fait le travail principal. Ouvrez une carte pour voir le pipeline, les résultats et le code.</p>
             </div>
             <span id="project-count" aria-live="polite"></span>
           </div>
