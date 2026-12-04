@@ -477,7 +477,7 @@
       list.querySelectorAll('[data-open]').forEach((b) => b.addEventListener('click', () => openProject(b.dataset.open, b)));
     }
     const com = document.getElementById('community-list');
-    if (com) com.innerHTML = (window.COMMUNITY || []).map((c) => `<li><strong>${esc(L(c.title))}</strong><span>${esc(L(c.text))}</span></li>`).join('');
+    if (com) com.innerHTML = (window.COMMUNITY || []).map((c) => `<li><strong>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(L(c.title))}</a>` : esc(L(c.title))}</strong><span>${esc(L(c.text))}</span></li>`).join('');
   }
 
   function renderAll() {

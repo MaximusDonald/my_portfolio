@@ -418,10 +418,12 @@ window.TIMELINE = [
 ];
 
 window.COMMUNITY = [
+  { title: { fr: 'BWAI 2026 · Benin Workshop on AI', en: 'BWAI 2026 · Benin Workshop on AI' },
+    text: { fr: 'Participant à la 6ᵉ édition, organisée par l’IFRI à l’Université d’Abomey-Calavi du 23 au 27 novembre 2026 : conférences, communications scientifiques et ateliers sur l’IA au Bénin.',
+            en: 'Attended the 6th edition, hosted by IFRI at the University of Abomey-Calavi on 23–27 November 2026: talks, research papers and hands-on workshops on AI in Benin.' },
+    url: 'https://bwai-ifri-uac.bj/' },
   { title: { fr: 'NASA Space Apps Challenge', en: 'NASA Space Apps Challenge' },
     text: { fr: 'Avec Sirius Space Association : démo et pitch d’un moteur de recherche sur la biologie spatiale.', en: 'With Sirius Space Association: demo and pitch of a space-biology search engine.' } },
-  { title: { fr: 'Build with AI 2026', en: 'Build with AI 2026' },
-    text: { fr: 'Ateliers Google Developer Groups sur Gemini et les outils d’IA de Google.', en: 'Google Developer Groups workshops on Gemini and Google’s AI tools.' } },
   { title: { fr: 'Club IA & IoT · IFRI', en: 'AI & IoT Club · IFRI' },
     text: { fr: 'Projet d’équipe en robotique : le bras joueur d’échecs.', en: 'Team robotics project: the chess-playing arm.' } }
 ];
