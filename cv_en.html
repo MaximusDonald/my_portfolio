@@ -1,255 +1,107 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV - Donald Chogou - AI & Computer Science</title>
+    <title>Resume - Donald Chogou - AI & Computer Science</title>
     <style>
-        /* Color variables */
+        @page { size: A4; margin: 0; }
         :root {
             --primary: #0f172a;
             --secondary: #2563eb;
             --text-main: #334155;
             --text-muted: #64748b;
-            --bg-sidebar: #f8fafc;
         }
-
-        /* Reset and base styles */
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Segoe UI', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif;
             background-color: #e2e8f0;
             color: var(--text-main);
-            line-height: 1.4;
-            font-size: 13px; /* Reduced size to fit everything */
+            line-height: 1.38;
+            font-size: 12.2px;
         }
-
-        /* A4 format */
         .cv-container {
             width: 21cm;
-            min-height: 29.7cm;
+            height: 29.7cm;
             margin: 20px auto;
             background: #ffffff;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
             display: flex;
             overflow: hidden;
         }
-
-        /* Left column (sidebar) */
-        .sidebar {
-            width: 32%;
-            background-color: var(--primary);
-            color: #f8fafc;
-            padding: 25px 20px;
-        }
-
+        .sidebar { width: 31%; background-color: var(--primary); color: #f8fafc; padding: 26px 18px; }
         .sidebar h2 {
-            color: #fff;
-            font-size: 1.1em;
-            text-transform: uppercase;
-            border-bottom: 2px solid var(--secondary);
-            padding-bottom: 5px;
-            margin: 20px 0 10px 0;
-            letter-spacing: 1px;
+            color: #fff; font-size: 1.05em; text-transform: uppercase;
+            border-bottom: 2px solid var(--secondary); padding-bottom: 4px;
+            margin: 18px 0 9px 0; letter-spacing: 1px;
         }
-
-        .contact-list {
-            list-style: none;
-            margin-bottom: 20px;
-        }
-
-        .contact-list li {
-            margin-bottom: 8px;
-            font-size: 0.95em;
-            word-wrap: break-word;
-        }
-
-        .contact-list a {
-            color: #93c5fd;
-            text-decoration: none;
-        }
-
-        /* Compact skill badges */
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-            list-style: none;
-        }
-
+        .contact-list { list-style: none; }
+        .contact-list li { margin-bottom: 7px; font-size: 0.95em; word-wrap: break-word; }
+        .contact-list a { color: #93c5fd; text-decoration: none; }
+        .skill-group { margin-bottom: 8px; }
+        .skill-group .label { font-size: 0.82em; text-transform: uppercase; letter-spacing: .6px; color: #93c5fd; font-weight: 700; margin-bottom: 4px; }
+        .skills-list { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; }
         .skills-list li {
-            background: rgba(255, 255, 255, 0.1);
-            color: #e2e8f0;
-            padding: 3px 8px;
-            border-radius: 4px;
-            font-size: 0.85em;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255,255,255,0.1); color: #e2e8f0; padding: 2px 7px;
+            border-radius: 4px; font-size: 0.84em; border: 1px solid rgba(255,255,255,0.2);
         }
-
-        .text-list {
-            list-style: none;
-            font-size: 0.95em;
-        }
-        
-        .text-list li {
-            margin-bottom: 6px;
-        }
-
-        /* Right column (main content) */
-        .main-content {
-            width: 68%;
-            padding: 25px 30px;
-        }
-
-        header {
-            margin-bottom: 20px;
-        }
-
-        header h1 {
-            color: var(--primary);
-            font-size: 2.2em;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            line-height: 1.1;
-            margin-bottom: 5px;
-        }
-
-        header h2 {
-            color: var(--secondary);
-            font-size: 1.1em;
-            font-weight: 600;
-            text-transform: uppercase;
-        }
-
-        .profile-text {
-            font-size: 0.95em;
-            margin-bottom: 20px;
-            text-align: justify;
-        }
-
+        .text-list { list-style: none; font-size: 0.95em; }
+        .text-list li { margin-bottom: 5px; }
+        .main-content { width: 69%; padding: 26px 26px 20px; }
+        header { margin-bottom: 12px; }
+        header h1 { color: var(--primary); font-size: 2.15em; text-transform: uppercase; letter-spacing: 1px; line-height: 1.1; margin-bottom: 4px; }
+        header h2 { color: var(--secondary); font-size: 1.05em; font-weight: 600; text-transform: uppercase; }
+        .profile-text { font-size: 0.97em; margin-bottom: 6px; text-align: justify; }
         .main-content h3.section-title {
-            color: var(--primary);
-            font-size: 1.1em;
-            text-transform: uppercase;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 4px;
-            margin-bottom: 12px;
-            margin-top: 15px;
+            color: var(--primary); font-size: 1.05em; text-transform: uppercase;
+            border-bottom: 2px solid #e2e8f0; padding-bottom: 3px; margin: 11px 0 8px;
         }
-
-        .item {
-            margin-bottom: 12px;
-        }
-
-        .item-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 3px;
-        }
-
-        .item-title {
-            font-weight: 700;
-            color: var(--primary);
-            font-size: 1.05em;
-        }
-
-        .item-title a {
-            color: var(--secondary);
-            text-decoration: none;
-        }
-
-        .item-company {
-            color: var(--text-main);
-            font-weight: 600;
-        }
-
-        .item-date {
-            font-size: 0.85em;
-            color: var(--text-muted);
-            font-weight: 500;
-            text-align: right;
-            min-width: 120px;
-        }
-
-        .item ul {
-            padding-left: 15px;
-            font-size: 0.95em;
-        }
-
-        .item ul li {
-            margin-bottom: 3px;
-        }
-
-        .tag {
-            font-size: 0.7em;
-            background: #e2e8f0;
-            padding: 1px 6px;
-            border-radius: 8px;
-            vertical-align: middle;
-            margin-left: 5px;
-        }
-
-        /* Print settings (Ctrl+P) */
+        .item { margin-bottom: 8px; }
+        .item-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 2px; }
+        .item-title { font-weight: 700; color: var(--primary); font-size: 1.02em; }
+        .item-title a { color: var(--secondary); text-decoration: none; }
+        .item-company { color: var(--text-main); font-weight: 600; }
+        .item-date { font-size: 0.84em; color: var(--text-muted); font-weight: 500; text-align: right; white-space: nowrap; }
+        .item ul { padding-left: 14px; font-size: 0.95em; }
+        .item ul li { margin-bottom: 2px; }
+        .tag { font-size: 0.72em; background: #e2e8f0; padding: 1px 6px; border-radius: 8px; vertical-align: middle; margin-left: 4px; font-weight: 600; color: var(--text-main); }
         @media print {
-            body {
-                background: white;
-            }
-            .cv-container {
-                margin: 0;
-                width: 100%;
-                box-shadow: none;
-            }
-            /* Force background colors when printing (important for the sidebar) */
-            * {
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-            }
+            body { background: white; }
+            .cv-container { margin: 0; box-shadow: none; }
+            * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
         }
     </style>
 </head>
 <body>
-
     <div class="cv-container">
-        
-        <!-- LEFT COLUMN (Sidebar) -->
         <aside class="sidebar">
             <h2 style="margin-top: 0;">Contact</h2>
             <ul class="contact-list">
                 <li>📧 donaldchogou@gmail.com</li>
-                <li>📱 +229 0144452240</li>
+                <li>📱 +229 01 44 45 22 40</li>
                 <li>📍 Abomey-Calavi, Benin</li>
-                <li>💻 <a href="https://github.com/MaximusDonald" target="_blank">github.com/MaximusDonald</a></li>
-                <li>🔗 <a href="https://www.linkedin.com/in/donald-chogou-b44174354" target="_blank">LinkedIn</a></li>
+                <li>💻 <a href="https://github.com/MaximusDonald">github.com/MaximusDonald</a></li>
+                <li>🔗 <a href="https://www.linkedin.com/in/donald-chogou-b44174354">linkedin.com/in/donald-chogou</a></li>
+                <li>🌐 <a href="https://maximusdonald.github.io/my_portfolio/">Portfolio</a></li>
             </ul>
 
             <h2>Skills</h2>
-            <ul class="skills-list">
-                <li>Python</li>
-                <li>C/C++</li>
-                <li>SQL</li>
-                <li>JavaScript</li>
-                <li>FastAPI</li>
-                <li>React</li>
-                <li>Laravel</li>
-                <li>Django</li>
-                <li>CrewAI</li>
-                <li>LangChain</li>
-                <li>PyTorch</li>
-                <li>Scikit-learn</li>
-                <li>XGBoost</li>
-                <li>Pandas</li>
-                <li>ChromaDB</li>
-                <li>Gemini API</li>
-                <li>Git</li>
-                <li>PostgreSQL</li>
-                <li>Docker</li>
-            </ul>
+            <div class="skill-group">
+                <div class="label">Languages</div>
+                <ul class="skills-list"><li>Python</li><li>C</li><li>C++</li><li>JavaScript</li><li>SQL</li><li>HTML/CSS</li></ul>
+            </div>
+            <div class="skill-group">
+                <div class="label">Frameworks</div>
+                <ul class="skills-list"><li>FastAPI</li><li>React</li><li>Django</li><li>Laravel</li></ul>
+            </div>
+            <div class="skill-group">
+                <div class="label">AI &amp; Data Science</div>
+                <ul class="skills-list"><li>CrewAI</li><li>Scikit-learn</li><li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>XGBoost</li><li>NetworkX</li><li>Gemini API</li><li>LLMs (Llama 70B)</li></ul>
+            </div>
+            <div class="skill-group">
+                <div class="label">Tools</div>
+                <ul class="skills-list"><li>Git</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Vite</li><li>Google Colab</li><li>Jupyter</li></ul>
+            </div>
 
             <h2>Certifications</h2>
             <ul class="text-list">
@@ -259,110 +111,119 @@
 
             <h2>Languages</h2>
             <ul class="text-list">
-                <li>French (Fluent)</li>
-                <li>English (Intermediate)</li>
+                <li>French: Fluent</li>
+                <li>English: Intermediate</li>
             </ul>
 
             <h2>Interests</h2>
             <ul class="text-list">
-                <li>AI & Machine Learning</li>
-                <li>Web & Mobile Development</li>
+                <li>Artificial intelligence</li>
                 <li>Robotics</li>
-                <li>Reading</li>
+                <li>Hackathons</li>
+                <li>Competitive programming</li>
             </ul>
         </aside>
 
-        <!-- RIGHT COLUMN (Main content) -->
         <main class="main-content">
-            
             <header>
                 <h1>Donald Chogou</h1>
-                <h2>AI & Computer Science Student</h2>
+                <h2>Artificial Intelligence &amp; Computer Science Student</h2>
             </header>
 
+            <h3 class="section-title" style="margin-top:4px">Profile</h3>
             <p class="profile-text">
-                AI undergraduate student at IFRI specializing in autonomous agent architectures, NLP, and predictive modeling. Combining a strong theoretical foundation with full-stack development skills to build robust, intelligent applications.
+                AI student at IFRI focused on Machine Learning, agent architectures and generative AI applications. Passionate about advanced predictive modelling, full-stack development and solving complex, high-impact problems.
             </p>
 
             <h3 class="section-title">Professional Experience</h3>
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">AI Developer Intern <span class="item-company">| Rightcom</span></span>
-                    <span class="item-date">Jun - Jul 2026 | Cotonou</span>
+                    <span class="item-title">AI Developer Intern <span class="item-company">| Rightcom Distribution</span></span>
+                    <span class="item-date">Jun 22 – Jul 21, 2026</span>
                 </div>
                 <ul>
-                    <li>Designed and built an internal RAG chatbot to automate access to the Quality and Performance department's procedures.</li>
-                    <li>Designed a role-based access control (RBAC) system with automatic Google Drive synchronization.</li>
+                    <li>Main assignment: designed and built a custom intelligent conversational agent (chatbot) to automate customer interaction and streamline the handling of the company's internal requests.</li>
                 </ul>
             </div>
 
-            <h3 class="section-title">Hackathons & Awards</h3>
+            <h3 class="section-title">Hackathons &amp; Awards</h3>
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">13th Place Nationally (Benin) <span class="item-company">| Hackathon DataTour 2026</span></span>
-                    <span class="item-date">May - Jun 2026</span>
+                    <span class="item-title">13<sup>th</sup> nationwide (Benin) <span class="item-company">| Hackathon DataTour 2026</span></span>
+                    <span class="item-date">May – Jun 2026</span>
                 </div>
                 <ul>
-                    <li><strong>Mobile Money Fraud Detection:</strong> Achieved a PRAUC score of 0.35597545 on real transactions.</li>
-                    <li>Built a hybrid architecture combining <strong>XGBoost</strong> and Logistic Regression, with transaction graph analysis.</li>
+                    <li>Mobile Money fraud detection challenge: reached a score of <strong>0.35597545 PRAUC</strong>.</li>
+                    <li>Learning architecture combining an <strong>XGBoost (dart/lossguide)</strong> model with a <strong>logistic regression</strong>.</li>
+                    <li>Feature engineering based on temporal analysis, relational and behavioural patterns, and graph analysis.</li>
                 </ul>
             </div>
-
-            <h3 class="section-title">Projects</h3>
-            
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title"><a href="https://learnquiz-frontend.onrender.com" target="_blank">LearnQuiz – AI-Powered Learning Platform</a></span>
-                    <span class="item-date">GitHub</span>
+                    <span class="item-title">Participant <span class="item-company">| NASA Space Apps Challenge</span></span>
+                    <span class="item-date">Sirius Space Association</span>
                 </div>
                 <ul>
-                    <li>Turns course materials (PDF/MD) into interactive quizzes and summaries using the Gemini API.</li>
-                    <li>Frontend React 18 (TypeScript, Zustand, Vite) & Backend FastAPI (PostgreSQL, SQLAlchemy).</li>
+                    <li>Development of an AI search engine involving data analysis and multidisciplinary teamwork.</li>
                 </ul>
             </div>
 
+            <h3 class="section-title">Recent Projects</h3>
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title"><a href="https://dataprep-frontend.vercel.app" target="_blank">Dataprep – Data Preprocessing Assistant</a> <span class="tag">In Progress</span></span>
-                    <span class="item-date">GitHub</span>
+                    <span class="item-title"><a href="https://github.com/MaximusDonald/LearnQuiz">LearnQuiz – Intelligent Learning Platform</a></span>
                 </div>
                 <ul>
-                    <li>Automatically explores tabular datasets to detect anomalies and provide LLM-powered recommendations.</li>
+                    <li>Automatic generation of interactive quizzes and summaries from PDF, Markdown or text files with the Gemini API (gemini-1.5-pro/flash).</li>
+                    <li>Stack: React 18 (TypeScript, Vite, Zustand) frontend, FastAPI (Python 3.11, PostgreSQL, SQLAlchemy, Alembic) backend.</li>
+                    <li>Interactive AI tutor, real-time Q&amp;A module and progress-tracking dashboard.</li>
                 </ul>
             </div>
-
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title"><a href="https://github.com/MaximusDonald/crew-search-agent" target="_blank">Crew Search Agent – Web Research Assistant</a></span>
-                    <span class="item-date">GitHub</span>
+                    <span class="item-title"><a href="https://github.com/MaximusDonald/crew-search-agent">Crew Search Agent – Autonomous Web Research Agent</a></span>
                 </div>
                 <ul>
-                    <li>Orchestrates autonomous semantic search agents using <strong>CrewAI</strong>.</li>
-                    <li>Generates summary reports with a local integration of <strong>Llama 70B</strong>.</li>
+                    <li>Simple web research agent built with the <strong>CrewAI</strong> multi-agent orchestration framework.</li>
+                    <li>DuckDuckGo search API wired into a pipeline that runs <strong>Llama 70B</strong> locally to produce a structured research report.</li>
                 </ul>
             </div>
-
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title"><a href="https://github.com/MaximusDonald/dataprep-backend">Dataprep – AI-Driven Data Preprocessing Pipeline</a> <span class="tag">In progress</span></span>
+                </div>
+                <ul>
+                    <li>File analysis backend: basic processing, metadata computation and automatic anomaly detection.</li>
+                    <li>LLM integration generating correction recommendations based on the dataset's schema and types.</li>
+                </ul>
+            </div>
             <div class="item">
                 <div class="item-header">
                     <span class="item-title">ChessResNet – Supervised Chess Engine</span>
-                    <span class="item-date">Personal Project</span>
                 </div>
                 <ul>
-                    <li>A dual-head convolutional neural network (CNN) with ~7.2M parameters, trained on 44M positions (GPU optimization with AMP FP16).</li>
+                    <li>Dual-head (policy/value) convolutional network with ~7.2M parameters, trained on 44M Lichess positions.</li>
+                    <li>GPU optimisation (AMP FP16, AdamW) – top-1 accuracy: 48%, top-5: 86.5%. Interactive Pygame interface.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">MindLens – Multimodal AI Decision System</span>
+                </div>
+                <ul>
+                    <li>Structured analysis with the Gemini API and robust JSON parsing.</li>
+                    <li>Secure asynchronous FastAPI REST API with optimised response time (&lt; 4 s).</li>
                 </ul>
             </div>
 
             <h3 class="section-title">Education</h3>
             <div class="item">
                 <div class="item-header">
-                    <span class="item-title">BSc in Computer Science – AI Track <span class="item-company">| IFRI - UAC</span></span>
-                    <span class="item-date">2024 - Present</span>
+                    <span class="item-title">Bachelor's in Computer Science – Artificial Intelligence track <span class="item-company">| IFRI – University of Abomey-Calavi</span></span>
+                    <span class="item-date">2024 – Present</span>
                 </div>
             </div>
-
         </main>
     </div>
-
 </body>
 </html>
-

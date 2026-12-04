@@ -1,66 +1,80 @@
-# Portfolio — CHOGOU Donald · ElFuegoX
+# Portfolio · Donald Chogou
 
-> Développeur Full-Stack · Étudiant en Intelligence Artificielle à l'IFRI (UAC, Bénin)
+Étudiant en intelligence artificielle à l'IFRI (Université d'Abomey-Calavi, Bénin). Ce dépôt contient mon portfolio, publié avec GitHub Pages.
 
-🔗 **Live :** [elfuegox.github.io/portfolio](https://maximusdonald.github.io/portfolio)
+**Site en ligne :** [maximusdonald.github.io/my_portfolio](https://maximusdonald.github.io/my_portfolio/)
 
----
+## Ce que montre le site
 
-## ✨ Stack technique
+- **Réalisations** : 14 projets d'IA (RAG juridique, traduction et sentiment en fongbé, vision et robotique, ML sur données béninoises, IA de jeu). Chaque carte s'ouvre sur un panneau qui détaille le pipeline étape par étape, les résultats chiffrés, les technologies et les liens vers le code.
+- **Réseau** : un graphe interactif qui relie chaque compétence aux projets où elle sert. Survoler ou choisir un nœud met en évidence ses liens, et on peut déplacer les nœuds. À côté, un classement indique la fréquence de chaque technologie dans les projets.
+- **Parcours** : frise chronologique (stage, hackathon, Kaggle, club, formation) éclairée au fil du défilement, suivie des événements et de la vie associative.
+- **CV** : visionneuse intégrée et téléchargement en français et en anglais.
+- **Deux langues** (FR / EN) et **deux thèmes** (sombre / clair), mémorisés dans le navigateur.
 
-| Couche | Technologie |
+## Animations
+
+| Élément | Comportement |
 |---|---|
-| Structure | HTML5 sémantique |
-| Style | Tailwind CSS compilé + CSS custom |
-| Typographies | Clash Display · Fraunces · Plus Jakarta Sans · JetBrains Mono |
-| Animations | Lenis smooth scroll · IntersectionObserver · CSS transitions |
-| Interactivité | Vanilla JS — dark/light mode, timeline laser, modales, scroll spy |
-| Déploiement | GitHub Pages (100% statique) |
+| Nom du héros | Les lettres montent une à une au chargement, la photo se dévoile derrière une ligne de scan |
+| Chiffres clés | Comptage animé au premier affichage |
+| Filtres de projets | Les cartes glissent vers leur nouvelle place (animation FLIP) |
+| Cartes | Halo lumineux qui suit le curseur |
+| Graphiques | Barres qui se remplissent lorsqu'elles entrent dans l'écran |
+| Panneau de projet | Ouverture latérale, étapes du pipeline allumées en cascade, impulsion qui parcourt la ligne |
+| Réseau | Simulation de forces en SVG, sans bibliothèque externe |
+| Frise | Une lumière descend avec le défilement et allume chaque étape |
 
----
+Toutes les animations se désactivent si le système demande de réduire les mouvements (`prefers-reduced-motion`).
 
-## 🗂️ Structure
+## Structure
 
 ```
-portfolio/
-├── index.html                        # Site complet (tout inline)
-├── package.json                       # Script de compilation Tailwind
-├── package-lock.json                  # Versions verrouillées
-├── tailwind.config.js                 # Configuration Tailwind
+my_portfolio/
+├── index.html              # Structure de la page et scripts de mise en page (thème, défilement, frise)
+├── assets/
+│   ├── data.js             # Contenu : projets, compétences, parcours, communauté (FR et EN)
+│   ├── app.js              # Langue, cartes, filtres, panneau de détail, graphe de compétences
+│   └── app.css             # Styles des composants
 ├── css/
-│   ├── tailwind-input.css             # Entrée Tailwind
-│   └── tailwind.css                   # CSS compilé pour la production
-├── logo_cd.png                       # Logo dark mode
-├── logo_cd_light.png                 # Logo light mode
-├── moiIndaba.jpeg                    # Photo de profil
-├── CV_Donald_Chogou_en.pdf   # CV — English version
-├── CV_Donald_Chogou.pdf   # CV — Version française
-├── img/
-│   ├── xonet.jpg
-│   ├── voicenote.jpg
-│   ├── dm_arena.jpg
-│   └── lex_copilot.jpg
-└── README.md
+│   ├── tailwind-input.css  # Entrée Tailwind
+│   └── tailwind.css        # CSS compilé
+├── cv_new.html             # Source du CV en français
+├── cv_en.html              # Source du CV en anglais
+├── CV_Donald_Chogou.pdf    # CV en français
+├── CV_Donald_Chogou_en.pdf # CV en anglais
+├── moiIndaba.jpeg          # Photo de profil
+├── logo_cd.png / logo_cd_light.png
+└── tailwind.config.js
 ```
 
----
+## Modifier le contenu
 
-## 🚀 Déploiement sur GitHub Pages
+Tout le texte des projets est dans `assets/data.js`. Pour ajouter un projet, copier un objet du tableau `PROJECTS` et remplir les champs :
 
-1. Installer les dépendances : `npm install`
-2. Compiler le CSS : `npm run build:css`
-3. Settings → Pages → Source : `main` branch, root `/`
-4. Live sur `https://maximusdonald.github.io/portfolio` en 2 minutes ✅
+- `domains` : filtres où il apparaît (`llm`, `nlp`, `vision`, `ml`, `games`)
+- `skills` : clés de `SKILLS`, qui créent les liens dans le graphe
+- `metrics` et `chart` (facultatifs) : chiffres animés et graphique en barres
+- `pipeline`, `highlights`, `stack`, `links`
 
----
+Les textes de l'interface (titres, boutons) sont dans l'objet `I18N` au début de `assets/app.js`.
 
-## 🌟 Fonctionnalités
+## Mettre à jour le CV
 
-- **Dark / Light mode** avec bascule dynamique du logo (orange braise ↔ bleu azur)
-- **Sidebar fixe** avec navigation ancres, scroll spy actif, popover CV bilingue
-- **Timeline laser** : la lumière progresse avec le scroll et allume les points au passage
-- **Modal CV** : visionneuse PDF intégrée + téléchargement EN et FR
-- **Lightbox photo** : agrandissement de la photo de profil
-- **Reveal animations** : apparitions soyeuses à l'entrée dans le viewport
-- **Responsive** : header mobile + drawer navigation
-- **SEO** : balises Open Graph pour un aperçu soigné sur LinkedIn, WhatsApp, Discord
+Les PDF sont générés depuis `cv_new.html` et `cv_en.html`. Ouvrir le fichier dans Chrome, puis Imprimer → Enregistrer en PDF, format A4, marges « Aucune », graphiques d'arrière-plan activés.
+
+## Développement local
+
+```bash
+npm install
+npm run build:css            # à relancer après ajout de classes Tailwind dans index.html ou assets/*.js
+python3 -m http.server 8000  # puis ouvrir http://localhost:8000
+```
+
+## Déploiement
+
+GitHub Pages publie la branche `main` à la racine (Settings → Pages). Le site est entièrement statique : HTML, CSS et JavaScript sans framework, avec Lenis pour le défilement doux.
+
+## Contact
+
+[donaldchogou@gmail.com](mailto:donaldchogou@gmail.com) · [LinkedIn](https://www.linkedin.com/in/donald-chogou-b44174354) · [GitHub](https://github.com/MaximusDonald)
