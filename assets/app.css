@@ -61,9 +61,9 @@ html.light .chip[aria-pressed="true"] { color: #fff; }
 .pcard-summary { font-size: .88rem; line-height: 1.65; color: var(--text-secondary); }
 .pcard-visual { margin-top: .2rem; }
 .pcard-foot { margin-top: auto; padding-top: .8rem; border-top: 1px dashed var(--border); display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
-.pcard-stack { font-size: .75rem; color: var(--text-tertiary); min-width: 0; }
+.pcard-stack { flex: 1 1 auto; font-size: .75rem; color: var(--text-tertiary); min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pcard-stack i { font-style: normal; margin: 0 .35rem; opacity: .5; }
-.pcard-open { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 600; color: var(--text-primary); background: none; border: 0; cursor: pointer; white-space: nowrap; }
+.pcard-open { flex: none; display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 600; color: var(--text-primary); background: none; border: 0; cursor: pointer; white-space: nowrap; }
 .pcard-open svg { width: 14px; height: 14px; transition: transform .25s ease; }
 .pcard:hover .pcard-open svg { transform: translateX(3px); }
 
@@ -123,7 +123,7 @@ html.light .chip[aria-pressed="true"] { color: #fff; }
 
 .freq { display: flex; flex-direction: column; gap: .35rem; }
 .freq h3 { font-size: .82rem; font-weight: 600; color: var(--text-primary); margin-bottom: .3rem; }
-.freq-row { width: 100%; display: grid; grid-template-columns: 7.4rem minmax(0, 1fr) 1.2rem; gap: .5rem; align-items: center; background: none; border: 0; padding: .15rem 0; cursor: pointer; text-align: left; font-size: .76rem; color: var(--text-secondary); }
+.freq-row { width: 100%; display: grid; grid-template-columns: 9.2rem minmax(0, 1fr) 1.2rem; gap: .5rem; align-items: center; background: none; border: 0; padding: .15rem 0; cursor: pointer; text-align: left; font-size: .76rem; color: var(--text-secondary); }
 .freq-row:hover .freq-label, .freq-row.is-active .freq-label { color: var(--text-primary); }
 .freq-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .freq-track { height: 6px; border-radius: 999px; background: var(--border); overflow: hidden; }
@@ -221,3 +221,10 @@ html.light .dlg-link:first-child { color: #fff; }
   .is-open .pipeline::after { animation: none; }
   #project-dialog { transition: none; }
 }
+
+/* Icônes : si la police n'est pas encore chargée, le nom de l'icône ne déborde pas */
+.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1; overflow: hidden; white-space: nowrap; flex: none; }
+/* Page figée pendant qu'une fenêtre est ouverte */
+html.is-locked, html.is-locked body { overflow: hidden; }
+/* Barre latérale : la rangée du bas reste dans la largeur */
+aside .lang-toggle { flex: none; }
