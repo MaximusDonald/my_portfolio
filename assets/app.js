@@ -261,6 +261,7 @@
       <footer class="dlg-foot">${links || (p.private ? `<p class="dlg-private">${esc(t('dialog.private'))}</p>` : '')}</footer>`;
     dlg.querySelector('.dlg-close').setAttribute('aria-label', t('dialog.close'));
     dlg.showModal();
+    lockPage(true);
     dlg.querySelector('.dlg-body').scrollTop = 0;
     requestAnimationFrame(() => {
       dlg.classList.add('is-open');
@@ -272,7 +273,13 @@
     const dlg = document.getElementById('project-dialog');
     if (!dlg || !dlg.open) return;
     dlg.classList.remove('is-open');
-    setTimeout(() => { dlg.close(); if (lastOpener) lastOpener.focus({ preventScroll: true }); }, reduceMotion ? 0 : 220);
+    setTimeout(() => { dlg.close(); lockPage(false); if (lastOpener) lastOpener.focus({ preventScroll: true }); }, reduceMotion ? 0 : 220);
+  }
+
+  // Pendant qu'une fenêtre est ouverte, la molette fait défiler la fenêtre et non la page
+  function lockPage(on) {
+    document.documentElement.classList.toggle('is-locked', on);
+    if (window.lenis) { if (on) window.lenis.stop(); else window.lenis.start(); }
   }
 
   /* ---------- Réseau de compétences (graphe force) ---------- */
@@ -295,13 +302,13 @@
       if (!usage[k]) return;
       const a = (i / Object.keys(SKILLS).length) * Math.PI * 2;
       const old = prev.get('s:' + k);
-      nodes.push({ id: 's:' + k, key: k, type: 'skill', label: L(SKILLS[k]), r: 5 + usage[k] * 1.6, n: usage[k],
+      nodes.push({ id: 's:' + k, key: k, type: 'skill', label: L(SKILLS[k]), lw: L(SKILLS[k]).length * 6, r: 5 + usage[k] * 1.6, n: usage[k],
         x: old ? old.x : cx + Math.cos(a) * graph.w * 0.18, y: old ? old.y : cy + Math.sin(a) * graph.h * 0.18, vx: 0, vy: 0 });
     });
     PROJECTS.forEach((p, i) => {
       const a = (i / PROJECTS.length) * Math.PI * 2 + 0.3;
       const old = prev.get('p:' + p.id);
-      nodes.push({ id: 'p:' + p.id, key: p.id, type: 'project', label: L(p.title), r: 6,
+      nodes.push({ id: 'p:' + p.id, key: p.id, type: 'project', label: L(p.title), lw: L(p.title).length * 6.6, r: 6,
         x: old ? old.x : cx + Math.cos(a) * graph.w * 0.38, y: old ? old.y : cy + Math.sin(a) * graph.h * 0.36, vx: 0, vy: 0 });
     });
     const byId = new Map(nodes.map((n) => [n.id, n]));
@@ -359,6 +366,18 @@
         dx /= d; dy /= d;
         a.vx -= dx * f * alpha; a.vy -= dy * f * alpha; b.vx += dx * f * alpha; b.vy += dy * f * alpha;
         if (d < minD) { const push = (minD - d) * 0.02; a.vx -= dx * push; a.vy -= dy * push; b.vx += dx * push; b.vy += dy * push; }
+      }
+    }
+    // Étiquettes : si deux libellés se chevauchent, on les écarte verticalement
+    for (let i = 0; i < N.length; i++) {
+      for (let j = i + 1; j < N.length; j++) {
+        const a = N[i], b = N[j];
+        const ax0 = a.x - a.r, ax1 = a.x + a.r + 6 + a.lw, bx0 = b.x - b.r, bx1 = b.x + b.r + 6 + b.lw;
+        const dy = b.y - a.y;
+        if (ax0 < bx1 && bx0 < ax1 && Math.abs(dy) < Math.max(a.r, b.r) + 12) {
+          const push = ((Math.max(a.r, b.r) + 12) - Math.abs(dy)) * 0.18 * (dy >= 0 ? 1 : -1);
+          a.vy -= push; b.vy += push;
+        }
       }
     }
     graph.links.forEach((l) => {
@@ -508,6 +527,7 @@
     const cvFrame = document.getElementById('cv-frame');
     if (cvModal && cvFrame) {
       new MutationObserver(() => {
+        lockPage(cvModal.open);
         if (cvModal.open && cvFrame.getAttribute('src') !== cvFrame.dataset.src) { cvFrame.src = cvFrame.dataset.src; }
       }).observe(cvModal, { attributes: true, attributeFilter: ['open'] });
     }
