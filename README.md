@@ -6,11 +6,11 @@
 
 ## Ce que montre le site
 
-- **Réalisations** : 14 projets d'IA (RAG juridique, traduction et sentiment en fongbé, vision et robotique, ML sur données béninoises, IA de jeu). Chaque carte s'ouvre sur un panneau qui détaille le pipeline étape par étape, les résultats chiffrés, les technologies et les liens vers le code.
+- **Réalisations** : 13 projets d'IA (RAG juridique, traduction fongbé → français, vision et robotique, ML sur données béninoises, IA de jeu). Chaque carte s'ouvre sur un panneau qui détaille le pipeline étape par étape, les résultats chiffrés, les technologies et les liens vers le code.
 - **Réseau** : un graphe interactif qui relie chaque compétence aux projets où elle sert. Survoler ou choisir un nœud met en évidence ses liens, et on peut déplacer les nœuds. À côté, un classement indique la fréquence de chaque technologie dans les projets.
-- **Parcours** : frise chronologique (stage, hackathon, Kaggle, club, formation) éclairée au fil du défilement, suivie des événements et de la vie associative.
+- **Parcours** : frise chronologique (stage, hackathon, Kaggle, club, formation) éclairée au fil du défilement, suivie des événements (BWAI 2026, NASA Space Apps) et de la vie associative.
 - **CV** : visionneuse intégrée et téléchargement en français et en anglais.
-- **Deux langues** (FR / EN) et **deux thèmes** (sombre / clair), mémorisés dans le navigateur.
+- **Deux langues** (FR / EN) et **deux thèmes** indigo (sombre / clair), mémorisés dans le navigateur.
 
 ## Animations
 
@@ -43,7 +43,7 @@ my_portfolio/
 ├── cv_en.html              # Source du CV en anglais
 ├── CV_Donald_Chogou.pdf    # CV en français
 ├── CV_Donald_Chogou_en.pdf # CV en anglais
-├── moiIndaba.jpeg          # Photo de profil
+├── profil.jpg              # Photo de profil
 ├── logo_cd.png / logo_cd_light.png
 └── tailwind.config.js
 ```
