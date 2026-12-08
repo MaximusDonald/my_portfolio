@@ -539,8 +539,8 @@
     }
   </style>
 
-  <link rel="stylesheet" href="css/tailwind.css?v=20261204b" />
-  <link rel="stylesheet" href="assets/app.css?v=20261204b" />
+  <link rel="stylesheet" href="css/tailwind.css?v=20261208" />
+  <link rel="stylesheet" href="assets/app.css?v=20261208" />
   <style>
     /* Direction artistique : indigo profond (inspiré des teintures indigo d'Afrique de l'Ouest) et laiton doux. */
     :root {
@@ -679,6 +679,7 @@
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors" href="#hero" data-i18n="nav.about">À propos</a>
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors" href="#projets" data-i18n="nav.projects">Réalisations</a>
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors" href="#reseau" data-i18n="nav.network">Réseau</a>
+        <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors" href="#carnet" data-i18n="nav.notes">Carnet</a>
         <a class="drawer-link py-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors" href="#parcours" data-i18n="nav.path">Parcours</a>
       </nav>
     </div>
@@ -728,6 +729,7 @@
         <nav class="flex flex-col gap-3 text-sm" id="desktop-nav">
           <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3" href="#projets"><span class="font-medium" data-i18n="nav.projects">Réalisations</span></a>
           <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3" href="#reseau"><span class="font-medium" data-i18n="nav.network">Réseau</span></a>
+          <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3" href="#carnet"><span class="font-medium" data-i18n="nav.notes">Carnet</span></a>
           <a class="nav-link py-2.5 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-all flex items-center gap-3" href="#parcours"><span class="font-medium" data-i18n="nav.path">Parcours</span></a>
         </nav>
       </div>
@@ -798,7 +800,7 @@
               <h1 class="hero-name" aria-label="Donald Chogou" data-split>Donald Chogou</h1>
               <p class="hero-role" data-i18n="hero.role">Je construis des systèmes d’IA qui servent ici : langues béninoises, droit ouest-africain, données locales.</p>
               <p class="hero-intro" data-i18n="hero.intro">En licence IA à l’IFRI, je passe de l’entraînement de modèles (traduction, classification, vision) à leur mise en service : API, interfaces, pipelines RAG. Je mesure avant de conclure, et je préfère un score honnête à une démo flatteuse.</p>
-              <a href="#projets" class="hero-cta"><span data-i18n="hero.cta">Voir les réalisations</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <div class="hero-actions"><a href="#projets" class="hero-cta"><span data-i18n="hero.cta">Voir les réalisations</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="recruteur.html" class="hero-alt" data-i18n="hero.recruiter">Version recruteur : une page, sans animation</a></div>
             </div>
             <figure class="hero-photo">
               <img src="profil.jpg" alt="Portrait de Donald Chogou" data-i18n-alt="hero.photo" width="800" height="1000" />
@@ -844,6 +846,19 @@
             </div>
           </div>
           <div id="skill-chips" class="chips" role="group"></div>
+        </section>
+
+        <!-- CARNET -->
+        <section id="carnet" class="flex flex-col gap-8 scroll-mt-20">
+          <div class="reveal">
+            <h2 class="sec-title" data-i18n="notes.title">Carnet</h2>
+            <p class="sec-lead" data-i18n="notes.lead">Ce qu’un projet m’a appris, sous forme de démo. Au DataTour, la fraude ne touchait qu’une petite partie des transactions : voici pourquoi l’exactitude ne veut rien dire dans ce cas, et ce que mesure la PR-AUC.</p>
+          </div>
+          <div class="carnet-card">
+            <h3 class="carnet-q" data-i18n="notes.q">Déplacez le seuil : à partir de quel score une transaction devient-elle suspecte ?</h3>
+            <div id="carnet-demo"></div>
+            <p class="carnet-take" data-i18n="notes.take">Un modèle qui répond toujours « légitime » obtient 98 % d’exactitude sans détecter une seule fraude. La PR-AUC, elle, vaut 0,02 pour un modèle au hasard : c’est la part de fraudes. Chaque point gagné au-dessus montre que le modèle trouve vraiment les fraudes.</p>
+          </div>
         </section>
 
         <!-- PARCOURS -->
@@ -945,8 +960,9 @@
     </div>
   </dialog>
 
-  <script src="assets/data.js?v=20261204b"></script>
-  <script src="assets/app.js?v=20261204b"></script>
+  <script src="assets/data.js?v=20261208"></script>
+  <script src="assets/app.js?v=20261208"></script>
+  <script src="assets/carnet.js?v=20261208"></script>
   <script>
     // Défilement doux (Lenis)
     window.lenis = null;
@@ -1018,7 +1034,7 @@
 
     // Navigation active selon la section visible
     const navLinks = document.querySelectorAll('#desktop-nav .nav-link');
-    const spySections = ['projets', 'reseau', 'parcours'].map((id) => document.getElementById(id)).filter(Boolean);
+    const spySections = ['projets', 'reseau', 'carnet', 'parcours'].map((id) => document.getElementById(id)).filter(Boolean);
     function updateSpy() {
       let current = '';
       const pos = window.scrollY + 220;

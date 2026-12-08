@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donald Chogou · Version recruteur</title>
+  <meta name="description" content="Donald Chogou, étudiant en IA à l'IFRI : parcours et projets sur une seule page, sans animation." />
+  <link rel="icon" type="image/png" href="logo_cd_light.png" />
+  <style>
+    :root { --ink: #1a2140; --muted: #4a5272; --soft: #6b7390; --line: #d8dce8; --accent: #3446b8; --bg: #ffffff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, 'Segoe UI', 'Noto Sans', Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; font-size: 15px; }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 28px 64px; }
+    a { color: var(--accent); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; margin-bottom: 36px; }
+    .top a { text-decoration: none; }
+    .top button { font: inherit; background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; color: var(--muted); }
+    h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: 34px; letter-spacing: -.02em; line-height: 1.1; }
+    .role { color: var(--muted); margin-top: 6px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 14px; }
+    .summary { margin-top: 18px; color: var(--muted); max-width: 68ch; }
+    h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: 21px; margin: 38px 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+    .row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; }
+    .row + .row { border-top: 1px dashed var(--line); }
+    .when { color: var(--soft); font-size: 13px; padding-top: 2px; }
+    .what strong { display: block; }
+    .what p { color: var(--muted); font-size: 14px; margin-top: 2px; }
+    .proj { padding: 14px 0; }
+    .proj + .proj { border-top: 1px dashed var(--line); }
+    .proj h3 { font-size: 16px; font-weight: 650; }
+    .proj .kind { color: var(--soft); font-size: 13px; font-weight: 400; margin-left: 6px; }
+    .proj .sum { margin-top: 4px; color: var(--muted); font-size: 14px; }
+    .proj ul { margin: 6px 0 0 18px; font-size: 14px; color: var(--muted); }
+    .proj .meta { margin-top: 6px; font-size: 13px; color: var(--soft); }
+    .proj .meta a { margin-left: 10px; }
+    .skills { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; font-size: 14px; }
+    .skills dt { color: var(--soft); }
+    footer { margin-top: 44px; font-size: 12px; color: var(--soft); }
+    @media (max-width: 600px) { .row, .skills { grid-template-columns: 1fr; gap: 2px; } main { padding: 28px 18px 48px; } }
+    @media print {
+      .top, footer { display: none; }
+      main { padding: 0; max-width: none; }
+      body { font-size: 11.5pt; }
+      a { color: var(--ink); text-decoration: none; }
+      .proj, .row { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <a href="./" id="back">← Portfolio complet</a>
+      <span>
+        <button type="button" id="print">Imprimer</button>
+        <button type="button" id="lang">EN</button>
+      </span>
+    </div>
+
+    <h1>Donald Chogou</h1>
+    <p class="role" id="role"></p>
+    <p class="contact">
+      <a href="mailto:donaldchogou@gmail.com">donaldchogou@gmail.com</a>
+      <span>+229 01 44 45 22 40</span>
+      <span id="city">Abomey-Calavi, Bénin</span>
+      <a href="https://github.com/MaximusDonald">github.com/MaximusDonald</a>
+      <a href="https://www.linkedin.com/in/donald-chogou-b44174354">LinkedIn</a>
+      <a href="CV_Donald_Chogou.pdf" id="cv">CV (PDF)</a>
+    </p>
+    <p class="summary" id="summary"></p>
+
+    <h2 id="h-path"></h2>
+    <div id="path"></div>
+
+    <h2 id="h-projects"></h2>
+    <div id="projects"></div>
+
+    <h2 id="h-skills"></h2>
+    <dl class="skills" id="skills"></dl>
+
+    <h2 id="h-community"></h2>
+    <div id="community"></div>
+
+    <footer id="foot"></footer>
+  </main>
+
+  <script src="assets/data.js?v=20261208"></script>
+  <script>
+    (function () {
+      const T = {
+        fr: { title: 'Donald Chogou · Version recruteur', role: 'Étudiant en intelligence artificielle, IFRI – Université d’Abomey-Calavi',
+          summary: 'En licence IA, je passe de l’entraînement de modèles (traduction, classification, vision) à leur mise en service : API, interfaces, pipelines RAG. Stage de développeur IA chez Rightcom Distribution en 2026, 13ᵉ au classement national du hackathon DataTour 2026.',
+          path: 'Parcours', projects: 'Projets', skills: 'Compétences', community: 'Communauté et événements', back: '← Portfolio complet', print: 'Imprimer', toggle: 'EN',
+          code: 'Code', private: 'Dépôt privé', city: 'Abomey-Calavi, Bénin', cv: 'CV_Donald_Chogou.pdf',
+          groups: [['Langages', 'Python, C, C++, JavaScript, SQL'], ['IA et données', 'PyTorch, Scikit-learn, XGBoost, LightGBM, Pandas, NumPy, NetworkX, CrewAI, API Gemini'], ['Applications', 'FastAPI, React, Django, Laravel, PostgreSQL, SQLAlchemy, Docker'], ['Langues', 'Français (courant), anglais (intermédiaire)']],
+          foot: 'Version sans animation du portfolio, générée à partir des mêmes données.' },
+        en: { title: 'Donald Chogou · Recruiter version', role: 'Artificial intelligence student, IFRI – University of Abomey-Calavi',
+          summary: 'As an AI undergraduate, I go from training models (translation, classification, vision) to shipping them: APIs, interfaces, RAG pipelines. AI developer intern at Rightcom Distribution in 2026, 13th nationwide at the DataTour 2026 hackathon.',
+          path: 'Path', projects: 'Projects', skills: 'Skills', community: 'Community and events', back: '← Full portfolio', print: 'Print', toggle: 'FR',
+          code: 'Code', private: 'Private repository', city: 'Abomey-Calavi, Benin', cv: 'CV_Donald_Chogou_en.pdf',
+          groups: [['Languages', 'Python, C, C++, JavaScript, SQL'], ['AI and data', 'PyTorch, Scikit-learn, XGBoost, LightGBM, Pandas, NumPy, NetworkX, CrewAI, Gemini API'], ['Applications', 'FastAPI, React, Django, Laravel, PostgreSQL, SQLAlchemy, Docker'], ['Spoken', 'French (fluent), English (intermediate)']],
+          foot: 'Animation-free version of the portfolio, generated from the same data.' }
+      };
+      let lang = 'fr';
+      try { lang = localStorage.getItem('lang') === 'en' ? 'en' : 'fr'; } catch (e) {}
+      const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const L = (o) => (o ? (o[lang] != null ? o[lang] : o.fr) : '');
+      const fmt = (v, d) => new Intl.NumberFormat(lang === 'fr' ? 'fr-FR' : 'en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }).format(v);
+      const $ = (id) => document.getElementById(id);
+
+      function render() {
+        const t = T[lang];
+        document.documentElement.lang = lang;
+        document.title = t.title;
+        $('role').textContent = t.role; $('summary').textContent = t.summary; $('city').textContent = t.city;
+        $('h-path').textContent = t.path; $('h-projects').textContent = t.projects; $('h-skills').textContent = t.skills; $('h-community').textContent = t.community;
+        $('back').textContent = t.back; $('print').textContent = t.print; $('lang').textContent = t.toggle; $('foot').textContent = t.foot;
+        $('cv').href = t.cv;
+
+        $('path').innerHTML = (window.TIMELINE || []).map((it) => `<div class="row"><div class="when">${esc(L(it.date))}</div><div class="what"><strong>${esc(L(it.title))}</strong><p>${esc(L(it.text))}</p></div></div>`).join('');
+
+        $('projects').innerHTML = (window.PROJECTS || []).map((p) => {
+          const metrics = (p.metrics || []).map((m) => {
+            const suf = lang === 'en' && m.suffixEn ? m.suffixEn : (m.suffix || '');
+            return `${m.prefix || ''}${fmt(m.value, m.decimals)}${suf} ${L(m)}`;
+          });
+          const links = (p.links || []).map((l) => `<a href="${esc(l.url)}">${esc(L(l))}</a>`).join('');
+          return `<article class="proj">
+            <h3>${esc(L(p.title))}<span class="kind">${esc(L(p.kind))}${p.status ? ' · ' + esc(L(p.status)) : ''}</span></h3>
+            <p class="sum">${esc(L(p.summary))}</p>
+            <ul>${(L(p.highlights) || []).slice(0, 2).map((h) => `<li>${esc(h)}</li>`).join('')}${metrics.length ? `<li>${esc(metrics.join(' ; '))}</li>` : ''}</ul>
+            <p class="meta">${esc(L(p.role))} · ${esc(p.stack.join(', '))}${links || (p.private ? ` · ${esc(t.private)}` : '')}</p>
+          </article>`;
+        }).join('');
+
+        $('skills').innerHTML = t.groups.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+        $('community').innerHTML = (window.COMMUNITY || []).map((c) => `<div class="row"><div class="when">${esc(L(c.title))}</div><div class="what"><p>${esc(L(c.text))}</p></div></div>`).join('');
+      }
+
+      $('lang').addEventListener('click', () => { lang = lang === 'fr' ? 'en' : 'fr'; try { localStorage.setItem('lang', lang); } catch (e) {} render(); });
+      $('print').addEventListener('click', () => window.print());
+      render();
+    })();
+  </script>
+</body>
+</html>
