@@ -4,7 +4,11 @@
 
   const I18N = {
     fr: {
-      'nav.projects': 'Réalisations', 'nav.network': 'Réseau', 'nav.path': 'Parcours', 'nav.about': 'À propos',
+      'nav.projects': 'Réalisations', 'nav.network': 'Réseau', 'nav.notes': 'Carnet',
+      'notes.title': 'Carnet', 'notes.lead': 'Ce qu’un projet m’a appris, sous forme de démo. Au DataTour, la fraude ne touchait qu’une petite partie des transactions : voici pourquoi l’exactitude ne veut rien dire dans ce cas, et ce que mesure la PR-AUC.',
+      'notes.q': 'Déplacez le seuil : à partir de quel score une transaction devient-elle suspecte ?',
+      'notes.take': 'Un modèle qui répond toujours « légitime » obtient 98 % d’exactitude sans détecter une seule fraude. La PR-AUC, elle, vaut 0,02 pour un modèle au hasard : c’est la part de fraudes. Chaque point gagné au-dessus montre que le modèle trouve vraiment les fraudes.',
+      'hero.recruiter': 'Version recruteur : une page, sans animation', 'nav.path': 'Parcours', 'nav.about': 'À propos',
       'side.role1': 'Étudiant en IA · Développeur full-stack',
       'side.role2': 'NLP · Agents & RAG · Vision',
       'side.school': 'IFRI, Université d’Abomey-Calavi',
@@ -35,7 +39,11 @@
       'dialog.private': 'Le code de ce projet est privé.', 'menu.title': 'Navigation', 'menu.open': 'Ouvrir le menu', 'theme': 'Changer de thème'
     },
     en: {
-      'nav.projects': 'Work', 'nav.network': 'Network', 'nav.path': 'Path', 'nav.about': 'About',
+      'nav.projects': 'Work', 'nav.network': 'Network', 'nav.notes': 'Notebook',
+      'notes.title': 'Notebook', 'notes.lead': 'What a project taught me, as a demo. At DataTour, fraud only touched a small share of transactions: here is why accuracy means nothing in that case, and what PR-AUC measures.',
+      'notes.q': 'Move the threshold: from which score should a transaction be flagged?',
+      'notes.take': 'A model that always answers “legitimate” gets 98% accuracy without catching a single fraud. PR-AUC, on the other hand, is 0.02 for a random model: the share of frauds. Every point above that shows the model really finds frauds.',
+      'hero.recruiter': 'Recruiter version: one page, no animation', 'nav.path': 'Path', 'nav.about': 'About',
       'side.role1': 'AI student · Full-stack developer',
       'side.role2': 'NLP · Agents & RAG · Vision',
       'side.school': 'IFRI, University of Abomey-Calavi',

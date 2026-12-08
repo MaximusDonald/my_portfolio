@@ -228,3 +228,51 @@ html.light .dlg-link:first-child { color: #fff; }
 html.is-locked, html.is-locked body { overflow: hidden; }
 /* Barre latérale : la rangée du bas reste dans la largeur */
 aside .lang-toggle { flex: none; }
+
+/* ---------- Héros : lien vers la version recruteur ---------- */
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.4rem; margin-top: 1.6rem; }
+.hero-actions .hero-cta { margin-top: 0; }
+.hero-alt { font-size: .88rem; color: var(--text-secondary); border-bottom: 1px solid var(--border); padding-bottom: 1px; transition: color .2s, border-color .2s; }
+.hero-alt:hover { color: var(--text-primary); border-color: var(--accent); }
+
+/* ---------- Carnet ---------- */
+.carnet-card { border: 1px solid var(--border); border-radius: 1rem; padding: 1.5rem; background: color-mix(in srgb, var(--bg-surface) 85%, transparent); display: flex; flex-direction: column; gap: 1.1rem; }
+.carnet-q { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.3rem; line-height: 1.3; color: var(--text-primary); letter-spacing: -.02em; }
+.carnet-take { font-size: .92rem; line-height: 1.7; color: var(--text-secondary); max-width: 70ch; border-left: 2px solid var(--flame); padding-left: 1rem; }
+#carnet-demo { display: flex; flex-direction: column; gap: .9rem; }
+.cd-view { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 1.5rem; align-items: start; }
+.cd-main { display: flex; flex-direction: column; gap: .8rem; min-width: 0; }
+.cd-hist { width: 100%; height: auto; display: block; }
+.cd-legit { fill: color-mix(in srgb, var(--accent) 35%, transparent); stroke: var(--accent); stroke-width: 1; }
+.cd-fraud { fill: color-mix(in srgb, var(--flame) 40%, transparent); stroke: var(--flame); stroke-width: 1.2; }
+.cd-zone { fill: color-mix(in srgb, var(--flame) 9%, transparent); }
+.cd-line { stroke: var(--text-primary); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.cd-axis { stroke: var(--border); stroke-width: 1; }
+.cd-tick { font: 500 10px 'Plus Jakarta Sans', sans-serif; fill: var(--text-tertiary); }
+.cd-legend { display: flex; gap: 1.2rem; font-size: .78rem; color: var(--text-secondary); }
+.cd-legend span { display: inline-flex; align-items: center; gap: .4rem; }
+.cd-legend i { width: 12px; height: 8px; border-radius: 2px; }
+.cd-sw-legit { background: var(--accent); } .cd-sw-fraud { background: var(--flame); }
+.cd-slider { display: flex; flex-direction: column; gap: .4rem; font-size: .85rem; color: var(--text-secondary); }
+.cd-slider b { color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.cd-slider input { width: 100%; accent-color: var(--accent); }
+.cd-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.cd-stats > div { border: 1px solid var(--border); border-radius: .7rem; padding: .7rem .8rem; display: flex; flex-direction: column; gap: .2rem; }
+.cd-k { font-size: .74rem; color: var(--text-tertiary); }
+.cd-v { font-family: 'Fraunces', Georgia, serif; font-size: 1.5rem; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.cd-counts { font-size: .82rem; color: var(--text-secondary); }
+.cd-curve { margin: 0; display: flex; flex-direction: column; gap: .5rem; }
+.cd-curve figcaption { font-size: .78rem; color: var(--text-tertiary); }
+.cd-curve svg { width: 100%; height: auto; }
+.cd-pr { fill: none; stroke: var(--accent); stroke-width: 2; }
+.cd-base { stroke: var(--text-tertiary); stroke-dasharray: 3 3; }
+.cd-dot { fill: var(--flame); stroke: var(--bg-body); stroke-width: 2; }
+.cd-ap { display: flex; justify-content: space-between; gap: .5rem; font-size: .8rem; color: var(--text-secondary); }
+.cd-ap b { color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.cd-ap.is-base b { color: var(--text-tertiary); font-weight: 500; }
+.cd-note { grid-column: 1 / -1; font-size: .74rem; color: var(--text-tertiary); }
+@media (max-width: 767px) {
+  .cd-view { grid-template-columns: 1fr; }
+  .carnet-card { padding: 1.1rem; }
+  .cd-v { font-size: 1.2rem; }
+}

@@ -8,8 +8,10 @@
 
 - **Réalisations** : 13 projets d'IA (RAG juridique, traduction fongbé → français, vision et robotique, ML sur données béninoises, IA de jeu). Chaque carte s'ouvre sur un panneau qui détaille le pipeline étape par étape, les résultats chiffrés, les technologies et les liens vers le code.
 - **Réseau** : un graphe interactif qui relie chaque compétence aux projets où elle sert. Survoler ou choisir un nœud met en évidence ses liens, et on peut déplacer les nœuds. À côté, un classement indique la fréquence de chaque technologie dans les projets.
+- **Carnet** : une démo interactive tirée du DataTour. On déplace un seuil de décision sur des données de fraude synthétiques et on voit pourquoi l'exactitude trompe, et ce que mesure la PR-AUC.
 - **Parcours** : frise chronologique (stage, hackathon, Kaggle, club, formation) éclairée au fil du défilement, suivie des événements (BWAI 2026, NASA Space Apps) et de la vie associative.
 - **CV** : visionneuse intégrée et téléchargement en français et en anglais.
+- **Version recruteur** (`recruteur.html`) : tout le contenu sur une page, sans animation, imprimable, générée à partir des mêmes données.
 - **Deux langues** (FR / EN) et **deux thèmes** indigo (sombre / clair), mémorisés dans le navigateur.
 
 ## Animations
@@ -32,9 +34,11 @@ Toutes les animations se désactivent si le système demande de réduire les mou
 ```
 my_portfolio/
 ├── index.html              # Structure de la page et scripts de mise en page (thème, défilement, frise)
+├── recruteur.html          # Version recruteur : une page, sans animation
 ├── assets/
 │   ├── data.js             # Contenu : projets, compétences, parcours, communauté (FR et EN)
 │   ├── app.js              # Langue, cartes, filtres, panneau de détail, graphe de compétences
+│   ├── carnet.js           # Démo interactive du carnet (seuil de décision et PR-AUC)
 │   └── app.css             # Styles des composants
 ├── css/
 │   ├── tailwind-input.css  # Entrée Tailwind
@@ -68,6 +72,7 @@ Les PDF sont générés depuis `cv_new.html` et `cv_en.html`. Ouvrir le fichier 
 ```bash
 npm install
 npm run build:css            # à relancer après ajout de classes Tailwind dans index.html ou assets/*.js
+# Après chaque modification de assets/, changer le numéro ?v= dans index.html pour forcer le rechargement
 python3 -m http.server 8000  # puis ouvrir http://localhost:8000
 ```
 
