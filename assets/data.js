@@ -91,7 +91,10 @@ window.PROJECTS = [
       ]
     },
     stack: ['PyTorch', 'ONNX Runtime', 'CTranslate2', 'FastAPI', 'AWS EC2', 'Amplify', 'DynamoDB', 'Caddy'],
-    links: [], private: true
+    links: [
+      { fr: 'Essayer la démo', en: 'Try the demo', url: 'https://fongbe.iaventuriers.site/' },
+      { fr: 'Code source', en: 'Source code', url: 'https://github.com/MaximusDonald/hackathon-nlp' }
+    ]
   },
   {
     id: 'ece', featured: true, domains: ['llm', 'nlp'], year: '2026',
