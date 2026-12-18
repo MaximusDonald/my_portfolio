@@ -170,7 +170,7 @@ html.light .chip[aria-pressed="true"] { color: #fff; }
 .dlg-list li::marker { color: var(--flame); }
 .dlg-stack { display: flex; flex-wrap: wrap; gap: .4rem; }
 .dlg-stack span { font-size: .78rem; padding: .25rem .6rem; border-radius: 999px; border: 1px solid var(--border); color: var(--text-secondary); }
-.dlg-foot { display: flex; flex-wrap: wrap; gap: .6rem; }
+.dlg-foot { background: none; border: 0; padding: 0; box-shadow: none; display: flex; flex-wrap: wrap; gap: .6rem; }
 .dlg-link { display: inline-flex; align-items: center; gap: .4rem; padding: .55rem .95rem; border-radius: 999px; border: 1px solid var(--accent); color: var(--text-primary); font-size: .85rem; font-weight: 600; transition: background-color .2s; }
 .dlg-link:first-child { background: var(--accent); color: #0e1220; }
 html.light .dlg-link:first-child { color: #fff; }
@@ -276,3 +276,11 @@ aside .lang-toggle { flex: none; }
   .carnet-card { padding: 1.1rem; }
   .cd-v { font-size: 1.2rem; }
 }
+
+/* ---------- Déploiement (fenêtre de détail) ---------- */
+.deploy { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: .9rem; overflow: hidden; }
+.deploy > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; padding: .7rem .9rem; }
+.deploy > div + div { border-top: 1px solid var(--border); }
+.deploy dt { font-size: .8rem; font-weight: 600; color: var(--flame); }
+.deploy dd { font-size: .86rem; line-height: 1.55; color: var(--text-secondary); }
+@media (max-width: 767px) { .deploy > div { grid-template-columns: 1fr; gap: .2rem; } }

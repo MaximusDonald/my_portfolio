@@ -8,6 +8,9 @@ window.SKILLS = {
   boosting: { fr: 'XGBoost / LightGBM', en: 'XGBoost / LightGBM' },
   pandas:   { fr: 'Pandas', en: 'Pandas' },
   nlp:      { fr: 'NLP', en: 'NLP' },
+  speech:   { fr: 'Reconnaissance vocale', en: 'Speech recognition' },
+  quant:    { fr: 'Quantification INT8', en: 'INT8 quantisation' },
+  aws:      { fr: 'AWS', en: 'AWS' },
   llm:      { fr: 'LLM · Gemini', en: 'LLM · Gemini' },
   rag:      { fr: 'RAG', en: 'RAG' },
   vector:   { fr: 'Bases vectorielles', en: 'Vector stores' },
@@ -33,6 +36,63 @@ window.DOMAINS = [
 ];
 
 window.PROJECTS = [
+  {
+    id: 'fongbe', featured: true, domains: ['nlp'], year: '2026',
+    skills: ['python', 'pytorch', 'nlp', 'speech', 'quant', 'fastapi', 'aws', 'docker'],
+    title: { fr: 'Fongbe Studio', en: 'Fongbe Studio' },
+    kind: { fr: 'Voix fongbé → texte → français', en: 'Fon speech → text → French' },
+    role: { fr: 'Projet personnel, parti d’un mini-projet de NLP en binôme · données, entraînement, application et déploiement', en: 'Personal project, grown from a pair NLP course project · data, training, app and deployment' },
+    summary: {
+      fr: 'On parle fongbé au micro : le système transcrit la phrase avec ses tons, puis la traduit en français. Tout tourne sur processeur, sans GPU, et chaque correction d’un utilisateur est gardée pour réentraîner les modèles.',
+      en: 'You speak Fon into the microphone: the system transcribes the sentence with its tones, then translates it into French. Everything runs on CPU, with no GPU, and every user correction is kept to retrain the models.'
+    },
+    highlights: {
+      fr: ['Transcription : deux modèles acoustiques de familles différentes (Parakeet 0,6B et OmniASR 300M) dont les erreurs se compensent, score de 0,07626 au défi Zindi Fongbe ASR.',
+           'Traduction : NLLB-600M et M2M100-418M affinés sur un corpus audité (59 % de doublons retirés), puis combinés par Minimum Bayes Risk. Le duo bat chaque modèle seul sur les 6 configurations testées.',
+           'Évaluation sur 5 091 phrases jamais vues à l’entraînement (FLORES-200, MAFAND-MT et un test interne), y compris en saisie sans tons.',
+           'Un recollement des syllabes en mots (algorithme de Viterbi sur un lexique de 7 928 mots) gagne +2,4 BLEU sur la chaîne voix → français, sans réentraîner aucun modèle.',
+           'Modèles quantifiés en INT8 (ONNX, CTranslate2) : la chaîne complète tient en 2,1 Go et traduit une phrase en 1,6 s environ sur 2 vCPU.'],
+      en: ['Speech recognition: two acoustic models from different families (Parakeet 0.6B and OmniASR 300M) whose errors cancel out, scoring 0.07626 in the Zindi Fongbe ASR challenge.',
+           'Translation: NLLB-600M and M2M100-418M fine-tuned on an audited corpus (59% duplicates removed), then combined with Minimum Bayes Risk. The pair beats each model alone on all 6 tested setups.',
+           'Evaluated on 5,091 sentences never seen in training (FLORES-200, MAFAND-MT and an internal test), including tone-free typing.',
+           'Rejoining syllables into words (Viterbi over a 7,928-word lexicon) adds +2.4 BLEU to the speech → French chain, without retraining any model.',
+           'Models quantised to INT8 (ONNX, CTranslate2): the full chain fits in 2.1 GB and translates a sentence in about 1.6 s on 2 vCPUs.']
+    },
+    chart: {
+      fr: 'chrF++ sur FLORES-200 (1 012 phrases jamais vues)', en: 'chrF++ on FLORES-200 (1,012 unseen sentences)', max: 35, decimals: 2,
+      items: [
+        { label: 'LSTM V4 (cours)', labelEn: 'LSTM V4 (course)', value: 14.43 }, { label: 'M2M100-418M', value: 27.3 },
+        { label: 'NLLB-600M', value: 30.0 }, { label: 'Duo MBR', labelEn: 'MBR pair', value: 30.56, best: true }
+      ]
+    },
+    metrics: [
+      { value: 28.07, decimals: 2, fr: 'BLEU sur le test interne (chrF++ 47,14)', en: 'BLEU on the internal test (chrF++ 47.14)' },
+      { value: 5091, fr: 'phrases de test, jamais vues à l’entraînement', en: 'test sentences, never seen in training' },
+      { value: 1.6, decimals: 1, prefix: '~', suffix: ' s', fr: 'par phrase sur processeur, sans GPU', en: 'per sentence on CPU, no GPU' }
+    ],
+    pipeline: {
+      fr: ['Micro du navigateur', 'Transcription tonale (2 modèles ONNX INT8)', 'Recollement des mots (Viterbi)', 'Traduction (duo NLLB + M2M100, MBR)', 'Correction par l’utilisateur', 'Export CSV + WAV pour réentraîner'],
+      en: ['Browser microphone', 'Tonal transcription (2 ONNX INT8 models)', 'Word rejoining (Viterbi)', 'Translation (NLLB + M2M100 pair, MBR)', 'User correction', 'CSV + WAV export for retraining']
+    },
+    deploy: {
+      fr: [
+        ['Interface', 'AWS Amplify : site statique servi en HTTPS, séparé du serveur.'],
+        ['Inférence', 'Amazon EC2 c7i-flex.large (2 vCPU Xeon Sapphire Rapids, 4 Go) : FastAPI sous systemd, modèles INT8 chargés à la demande. Aucun GPU.'],
+        ['HTTPS', 'Caddy en reverse proxy, certificat Let’s Encrypt renouvelé automatiquement, en-têtes de sécurité (HSTS).'],
+        ['Corrections', 'Amazon DynamoDB pour les textes corrigés, volume EBS chiffré pour les clips audio 16 kHz, export ZIP en un clic.'],
+        ['Sécurité', 'Aucune clé IAM stockée (profil d’instance, IMDSv2), port SSH fermé (accès par Session Manager), budget suivi par AWS Budgets.']
+      ],
+      en: [
+        ['Interface', 'AWS Amplify: static site served over HTTPS, decoupled from the server.'],
+        ['Inference', 'Amazon EC2 c7i-flex.large (2 Xeon Sapphire Rapids vCPUs, 4 GB): FastAPI under systemd, INT8 models loaded on demand. No GPU.'],
+        ['HTTPS', 'Caddy reverse proxy, auto-renewed Let’s Encrypt certificate, security headers (HSTS).'],
+        ['Corrections', 'Amazon DynamoDB for corrected text, encrypted EBS volume for 16 kHz audio clips, one-click ZIP export.'],
+        ['Security', 'No stored IAM keys (instance profile, IMDSv2), SSH port closed (Session Manager access), spending tracked with AWS Budgets.']
+      ]
+    },
+    stack: ['PyTorch', 'ONNX Runtime', 'CTranslate2', 'FastAPI', 'AWS EC2', 'Amplify', 'DynamoDB', 'Caddy'],
+    links: [], private: true
+  },
   {
     id: 'ece', featured: true, domains: ['llm', 'nlp'], year: '2026',
     skills: ['python', 'rag', 'llm', 'vector', 'fastapi', 'react', 'postgres', 'docker'],
@@ -61,42 +121,6 @@ window.PROJECTS = [
     },
     stack: ['FastAPI', 'Celery', 'PostgreSQL + pgvector', 'Redis', 'MinIO', 'Next.js 15', 'Docker'],
     links: [{ fr: 'Code source', en: 'Source code', url: 'https://github.com/MaximusDonald/ece' }]
-  },
-  {
-    id: 'fonfr', featured: true, domains: ['nlp'], year: '2026',
-    skills: ['python', 'pytorch', 'nlp', 'fastapi'],
-    title: { fr: 'Traduction fongbé → français', en: 'Fon → French translation' },
-    kind: { fr: 'Traduction automatique neuronale', en: 'Neural machine translation' },
-    role: { fr: 'Mini-projet NLP (INF1522) · binôme, modélisation et API', en: 'NLP course project (INF1522) · pair work, modelling and API' },
-    summary: {
-      fr: 'Six modèles encodeur-décodeur LSTM entraînés et comparés pour traduire le fongbé, une langue peu dotée du Bénin. Une API et une interface web permettent de traduire et de mettre les modèles côte à côte.',
-      en: 'Six LSTM encoder-decoder models trained and compared to translate Fon, a low-resource language of Benin. An API and a web interface let you translate and compare the models side by side.'
-    },
-    highlights: {
-      fr: ['Jeu de test isolé avant l’entraînement, phrases sources tirées par groupes pour éviter toute fuite.',
-           'Passage à SentencePiece BPE : plus aucun mot inconnu et 29 % de paramètres en moins.',
-           'Scores BLEU et chrF calculés par script, jamais saisis à la main.'],
-      en: ['Test set held out before training, source sentences split by group to prevent leakage.',
-           'Switch to SentencePiece BPE: no more unknown words and 29% fewer parameters.',
-           'BLEU and chrF computed by script, never typed in by hand.']
-    },
-    chart: {
-      fr: 'BLEU sur le corpus de test, par version', en: 'Test BLEU by model version', max: 25,
-      items: [
-        { label: 'LSTM', value: 1.28 }, { label: '+ attention', value: 1.59 }, { label: '2 couches', labelEn: '2 layers', value: 3.07 },
-        { label: 'V2 · 150k paires', labelEn: 'V2 · 150k pairs', value: 13.24 }, { label: 'V4 · BPE', value: 20.35, best: true }
-      ]
-    },
-    metrics: [
-      { value: 20.35, decimals: 2, fr: 'BLEU (chrF 39,05) pour le meilleur modèle', en: 'BLEU (chrF 39.05) for the best model' },
-      { value: 141, suffix: 'k', fr: 'paires de phrases d’entraînement', en: 'training sentence pairs' }
-    ],
-    pipeline: {
-      fr: ['Nettoyage et split sans fuite', 'Tokenisation BPE 8k', 'Seq2Seq LSTM + attention', 'Évaluation BLEU / chrF', 'API FastAPI et comparateur'],
-      en: ['Cleaning and leak-free split', '8k BPE tokenisation', 'Seq2Seq LSTM + attention', 'BLEU / chrF evaluation', 'FastAPI API and comparator']
-    },
-    stack: ['PyTorch', 'SentencePiece', 'sacreBLEU', 'FastAPI', 'Google Colab'],
-    links: [], private: true
   },
   {
     id: 'rightcom', featured: true, domains: ['llm'], year: '2026',
@@ -380,6 +404,12 @@ window.PROJECTS = [
 ];
 
 window.TIMELINE = [
+  {
+    date: { fr: 'Décembre 2026', en: 'December 2026' }, tag: { fr: 'Déploiement', en: 'Deployment' },
+    title: { fr: 'Fongbe Studio en ligne sur AWS', en: 'Fongbe Studio live on AWS' },
+    text: { fr: 'Transcription et traduction vocale fongbé → français, servies sur processeur sans GPU. Le modèle de transcription vient de ma participation au défi Zindi Fongbe ASR.', en: 'Fon → French speech transcription and translation, served on CPU without a GPU. The speech model comes from my entry to the Zindi Fongbe ASR challenge.' },
+    project: 'fongbe'
+  },
   {
     date: { fr: 'Novembre 2026', en: 'November 2026' }, tag: { fr: 'Projet', en: 'Project' },
     title: { fr: 'ECO-Compliance Engine', en: 'ECO-Compliance Engine' },

@@ -6,7 +6,7 @@
 
 ## Ce que montre le site
 
-- **Réalisations** : 13 projets d'IA (RAG juridique, traduction fongbé → français, vision et robotique, ML sur données béninoises, IA de jeu). Chaque carte s'ouvre sur un panneau qui détaille le pipeline étape par étape, les résultats chiffrés, les technologies et les liens vers le code.
+- **Réalisations** : 13 projets d'IA (Fongbe Studio : transcription et traduction vocale fongbé → français déployées sur AWS, RAG juridique, vision et robotique, ML sur données béninoises, IA de jeu). Chaque carte s'ouvre sur un panneau qui détaille le pipeline étape par étape, les résultats chiffrés, les technologies et les liens vers le code.
 - **Réseau** : un graphe interactif qui relie chaque compétence aux projets où elle sert. Survoler ou choisir un nœud met en évidence ses liens, et on peut déplacer les nœuds. À côté, un classement indique la fréquence de chaque technologie dans les projets.
 - **Carnet** : une démo interactive tirée du DataTour. On déplace un seuil de décision sur des données de fraude synthétiques et on voit pourquoi l'exactitude trompe, et ce que mesure la PR-AUC.
 - **Parcours** : frise chronologique (stage, hackathon, Kaggle, club, formation) éclairée au fil du défilement, suivie des événements (BWAI 2026, NASA Space Apps) et de la vie associative.
