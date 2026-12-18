@@ -63,6 +63,8 @@
         .item-company { color: var(--text-main); font-weight: 600; }
         .item-date { font-size: 0.84em; color: var(--text-muted); font-weight: 500; text-align: right; white-space: nowrap; }
         .item ul { padding-left: 14px; font-size: 0.95em; }
+        .item-links { font-size: 0.84em; margin-bottom: 2px; }
+        .item-links a { color: var(--secondary); text-decoration: none; }
         .item ul li { margin-bottom: 2px; }
         .tag { font-size: 0.72em; background: #e2e8f0; padding: 1px 6px; border-radius: 8px; vertical-align: middle; margin-left: 4px; font-weight: 600; color: var(--text-main); }
         @media print {
@@ -100,7 +102,7 @@
             </div>
             <div class="skill-group">
                 <div class="label">Outils</div>
-                <ul class="skills-list"><li>Git</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Vite</li><li>Google Colab</li><li>Jupyter</li></ul>
+                <ul class="skills-list"><li>Git</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>AWS (EC2, Amplify, DynamoDB)</li><li>ONNX / CTranslate2</li><li>Google Colab</li><li>Jupyter</li></ul>
             </div>
 
             <h2>Certifications</h2>
@@ -171,12 +173,22 @@
             <h3 class="section-title">Projets récents</h3>
             <div class="item">
                 <div class="item-header">
+                    <span class="item-title">Fongbe Studio – Transcription et traduction vocale fongbé → français</span>
+                </div>
+                <div class="item-links"><a href="https://fongbe.iaventuriers.site/">fongbe.iaventuriers.site</a> · <a href="https://github.com/MaximusDonald/hackathon-nlp">github.com/MaximusDonald/hackathon-nlp</a></div>
+                <ul>
+                    <li>Transcription tonale par deux modèles ONNX INT8 fusionnés (Parakeet 0,6B + OmniASR 300M) : score de 0,07626 au défi Zindi Fongbe ASR.</li>
+                    <li>Traduction par NLLB-600M et M2M100-418M affinés puis combinés par Minimum Bayes Risk : <strong>28,07 BLEU</strong> sur le test interne, évaluation sans fuite sur 5 091 phrases.</li>
+                    <li>Déployé sur AWS sans GPU (EC2, Amplify, DynamoDB, HTTPS via Caddy) : ~1,6 s par phrase ; les corrections des utilisateurs sont conservées pour le réentraînement.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-header">
                     <span class="item-title"><a href="https://github.com/MaximusDonald/LearnQuiz">LearnQuiz – Plateforme éducative intelligente</a></span>
                 </div>
                 <ul>
-                    <li>Génération automatique de quiz interactifs et de résumés via l'API Gemini (gemini-1.5-pro/flash) à partir de fichiers PDF, Markdown ou texte.</li>
-                    <li>Stack : React 18 (TypeScript, Vite, Zustand) en frontend, FastAPI (Python 3.11, PostgreSQL, SQLAlchemy, Alembic) en backend.</li>
-                    <li>Tuteur IA interactif, module Q&amp;A en temps réel et tableau de bord de suivi de progression.</li>
+                    <li>Quiz et résumés générés par l'API Gemini à partir de fichiers PDF, Markdown ou texte, avec tuteur IA et suivi de progression.</li>
+                    <li>React 18 (TypeScript, Vite, Zustand) et FastAPI (PostgreSQL, SQLAlchemy, Alembic).</li>
                 </ul>
             </div>
             <div class="item">
@@ -184,8 +196,7 @@
                     <span class="item-title"><a href="https://github.com/MaximusDonald/crew-search-agent">Crew Search Agent – Agent de recherche web autonome</a></span>
                 </div>
                 <ul>
-                    <li>Agent de recherche web simple utilisant le framework d'orchestration multi-agents <strong>CrewAI</strong>.</li>
-                    <li>API de recherche DuckDuckGo intégrée à un pipeline exploitant en local le modèle <strong>Llama 70B</strong> pour produire un rapport de recherche structuré.</li>
+                    <li>Agent <strong>CrewAI</strong> qui interroge DuckDuckGo et produit un rapport structuré avec <strong>Llama 70B</strong> en local.</li>
                 </ul>
             </div>
             <div class="item">
@@ -193,8 +204,7 @@
                     <span class="item-title"><a href="https://github.com/MaximusDonald/dataprep-backend">Dataprep – Pipeline de prétraitement de données par l'IA</a> <span class="tag">En cours</span></span>
                 </div>
                 <ul>
-                    <li>Backend d'analyse de fichiers : traitement de base, calcul de méta-données et détection automatique des anomalies.</li>
-                    <li>Interfaçage avec un LLM pour générer des recommandations de correction selon le schéma et le typage du dataset.</li>
+                    <li>Analyse de fichiers, détection automatique des anomalies et recommandations de correction générées par un LLM selon le schéma du dataset.</li>
                 </ul>
             </div>
             <div class="item">
@@ -211,8 +221,7 @@
                     <span class="item-title">MindLens – Système décisionnel multimodal IA</span>
                 </div>
                 <ul>
-                    <li>Analyse structurée via l'API Gemini avec parsing JSON robuste.</li>
-                    <li>API REST asynchrone sécurisée sous FastAPI avec un temps de réponse optimisé (&lt; 4 s).</li>
+                    <li>Analyse structurée via l'API Gemini (sortie JSON validée), API FastAPI asynchrone répondant en moins de 4 s.</li>
                 </ul>
             </div>
 

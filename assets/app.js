@@ -4,7 +4,11 @@
 
   const I18N = {
     fr: {
-      'nav.projects': 'Réalisations', 'nav.network': 'Réseau', 'nav.path': 'Parcours', 'nav.about': 'À propos',
+      'nav.projects': 'Réalisations', 'nav.network': 'Réseau', 'nav.notes': 'Carnet',
+      'notes.title': 'Carnet', 'notes.lead': 'Ce qu’un projet m’a appris, sous forme de démo. Au DataTour, la fraude ne touchait qu’une petite partie des transactions : voici pourquoi l’exactitude ne veut rien dire dans ce cas, et ce que mesure la PR-AUC.',
+      'notes.q': 'Déplacez le seuil : à partir de quel score une transaction devient-elle suspecte ?',
+      'notes.take': 'Un modèle qui répond toujours « légitime » obtient 98 % d’exactitude sans détecter une seule fraude. La PR-AUC, elle, vaut 0,02 pour un modèle au hasard : c’est la part de fraudes. Chaque point gagné au-dessus montre que le modèle trouve vraiment les fraudes.',
+      'hero.recruiter': 'Version recruteur : une page, sans animation', 'nav.path': 'Parcours', 'nav.about': 'À propos',
       'side.role1': 'Étudiant en IA · Développeur full-stack',
       'side.role2': 'NLP · Agents & RAG · Vision',
       'side.school': 'IFRI, Université d’Abomey-Calavi',
@@ -13,10 +17,10 @@
       'cv.fallback': 'L’aperçu n’est pas disponible dans ce navigateur.',
       'hero.badge': 'Étudiant en intelligence artificielle à l’IFRI',
       'hero.role': 'Je construis des systèmes d’IA qui servent ici : langues béninoises, droit ouest-africain, données locales.',
-      'hero.intro': 'En licence IA à l’IFRI, je passe de l’entraînement de modèles (traduction, classification, vision) à leur mise en service : API, interfaces, pipelines RAG. Je mesure avant de conclure, et je préfère un score honnête à une démo flatteuse.',
+      'hero.intro': 'En licence IA à l’IFRI, je passe de l’entraînement de modèles (parole, traduction, vision) à leur mise en service : API, interfaces, pipelines RAG, déploiement cloud. Je mesure avant de conclure, et je préfère un score honnête à une démo flatteuse.',
       'hero.f1': 'au classement national du hackathon DataTour 2026',
       'hero.f2': 'articles de loi indexés par ECO-Compliance Engine',
-      'hero.f3': 'BLEU pour notre traducteur fongbé → français',
+      'hero.f3': 'phrases de test, jamais vues à l’entraînement, pour évaluer Fongbe Studio',
       'hero.cta': 'Voir les réalisations', 'hero.photo': 'Portrait de Donald Chogou',
       'projects.title': 'Des idées mises en service',
       'projects.lead': 'Treize projets où l’IA fait le travail principal. Ouvrez une carte pour voir le pipeline, les résultats et le code.',
@@ -31,11 +35,15 @@
       'path.community': 'Communauté et événements', 'path.see': 'Voir le projet',
       'footer.title': 'Restons en contact', 'footer.lead': 'Pour un stage, un projet ou une discussion autour de l’IA.',
       'footer.by': 'Conçu et développé par', 'footer.time': 'Heure locale au Bénin',
-      'dialog.highlights': 'Ce qui compte', 'dialog.pipeline': 'Pipeline', 'dialog.stack': 'Technologies', 'dialog.close': 'Fermer',
+      'dialog.highlights': 'Ce qui compte', 'dialog.pipeline': 'Pipeline', 'dialog.deploy': 'Déploiement', 'dialog.stack': 'Technologies', 'dialog.close': 'Fermer',
       'dialog.private': 'Le code de ce projet est privé.', 'menu.title': 'Navigation', 'menu.open': 'Ouvrir le menu', 'theme': 'Changer de thème'
     },
     en: {
-      'nav.projects': 'Work', 'nav.network': 'Network', 'nav.path': 'Path', 'nav.about': 'About',
+      'nav.projects': 'Work', 'nav.network': 'Network', 'nav.notes': 'Notebook',
+      'notes.title': 'Notebook', 'notes.lead': 'What a project taught me, as a demo. At DataTour, fraud only touched a small share of transactions: here is why accuracy means nothing in that case, and what PR-AUC measures.',
+      'notes.q': 'Move the threshold: from which score should a transaction be flagged?',
+      'notes.take': 'A model that always answers “legitimate” gets 98% accuracy without catching a single fraud. PR-AUC, on the other hand, is 0.02 for a random model: the share of frauds. Every point above that shows the model really finds frauds.',
+      'hero.recruiter': 'Recruiter version: one page, no animation', 'nav.path': 'Path', 'nav.about': 'About',
       'side.role1': 'AI student · Full-stack developer',
       'side.role2': 'NLP · Agents & RAG · Vision',
       'side.school': 'IFRI, University of Abomey-Calavi',
@@ -44,10 +52,10 @@
       'cv.fallback': 'Preview is not available in this browser.',
       'hero.badge': 'Artificial intelligence student at IFRI',
       'hero.role': 'I build AI systems that are useful here: Beninese languages, West African law, local data.',
-      'hero.intro': 'As an AI undergraduate at IFRI, I go from training models (translation, classification, vision) to shipping them: APIs, interfaces, RAG pipelines. I measure before drawing conclusions, and I prefer an honest score to a flattering demo.',
+      'hero.intro': 'As an AI undergraduate at IFRI, I go from training models (speech, translation, vision) to shipping them: APIs, interfaces, RAG pipelines, cloud deployment. I measure before drawing conclusions, and I prefer an honest score to a flattering demo.',
       'hero.f1': 'nationwide at the DataTour 2026 hackathon',
       'hero.f2': 'law articles indexed by ECO-Compliance Engine',
-      'hero.f3': 'BLEU for our Fon → French translator',
+      'hero.f3': 'unseen test sentences used to evaluate Fongbe Studio',
       'hero.cta': 'See the work', 'hero.photo': 'Portrait of Donald Chogou',
       'projects.title': 'Ideas put to work',
       'projects.lead': 'Thirteen projects where AI does the main job. Open a card to see the pipeline, the results and the code.',
@@ -62,7 +70,7 @@
       'path.community': 'Community and events', 'path.see': 'See the project',
       'footer.title': 'Let’s keep in touch', 'footer.lead': 'For an internship, a project or a conversation about AI.',
       'footer.by': 'Designed and built by', 'footer.time': 'Local time in Benin',
-      'dialog.highlights': 'What matters', 'dialog.pipeline': 'Pipeline', 'dialog.stack': 'Technologies', 'dialog.close': 'Close',
+      'dialog.highlights': 'What matters', 'dialog.pipeline': 'Pipeline', 'dialog.deploy': 'Deployment', 'dialog.stack': 'Technologies', 'dialog.close': 'Close',
       'dialog.private': 'This project’s code is private.', 'menu.title': 'Navigation', 'menu.open': 'Open menu', 'theme': 'Toggle theme'
     }
   };
@@ -140,7 +148,7 @@
     const rows = c.items.map((it) => {
       const pct = Math.max(3, (it.value / c.max) * 100);
       const label = lang === 'en' && it.labelEn ? it.labelEn : it.label;
-      const val = fmt(it.value, it.value % 1 ? 2 : 0).replace(/,00$/, '') + (unit ? (lang === 'fr' && unit === '%' ? ' %' : unit) : '');
+      const val = fmt(it.value, c.decimals != null ? c.decimals : (it.value % 1 ? 2 : 0)).replace(c.decimals != null ? /^$/ : /,00$/, '') + (unit ? (lang === 'fr' && unit === '%' ? ' %' : unit) : '');
       return `<div class="bar-row${it.best ? ' is-best' : ''}"><span class="bar-label">${esc(label)}</span><span class="bar-track"><span class="bar-fill" style="--w:${pct}%"></span></span><span class="bar-val">${val}</span></div>`;
     }).join('');
     return `<figure class="chart"><figcaption>${esc(L(c))}</figcaption>${rows}</figure>`;
@@ -257,8 +265,9 @@
         <ol class="pipeline">${steps.map((s, i) => `<li style="--i:${i}"><span class="pipe-dot" aria-hidden="true"></span><span class="pipe-text">${esc(s)}</span></li>`).join('')}</ol>
       </section>
       <section><h4>${esc(t('dialog.highlights'))}</h4><ul class="dlg-list">${(L(p.highlights) || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul></section>
+      ${p.deploy ? `<section><h4>${esc(t('dialog.deploy'))}</h4><dl class="deploy">${L(p.deploy).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>` : ''}
       <section><h4>${esc(t('dialog.stack'))}</h4><p class="dlg-stack">${p.stack.map((s) => `<span>${esc(s)}</span>`).join('')}</p></section>
-      <footer class="dlg-foot">${links || (p.private ? `<p class="dlg-private">${esc(t('dialog.private'))}</p>` : '')}</footer>`;
+      <div class="dlg-foot">${links || (p.private ? `<p class="dlg-private">${esc(t('dialog.private'))}</p>` : '')}</div>`;
     dlg.querySelector('.dlg-close').setAttribute('aria-label', t('dialog.close'));
     dlg.showModal();
     lockPage(true);
